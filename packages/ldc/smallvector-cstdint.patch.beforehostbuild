@@ -1,0 +1,32 @@
+From: Sam James <sam@gentoo.org>
+Subject: [ADT] Add <cstdint> to SmallVector
+
+SmallVector uses uint32_t, uint64_t without including <cstdint>,
+which fails to build with GCC 15 after libstdc++ removed the
+transitive <stdint.h> include from <bits/atomic_base.h> and
+<bits/align.h> (gcc commit 3a817a4a5a6d94da9127af3be9f84a74e3076ee2,
+"libstdc++: Remove unnecessary uses of <stdint.h>").
+
+Upstream LLVM commit 7e44305041d96b064c197216b931ae3917a34ac1
+(PR #101761, cherry-picked to release/19.x as #101771).
+
+Fixes the ldc host build failure (w1a03, run 40957766574, 2026-10-30):
+  llvm/include/llvm/ADT/SmallVector.h:88:69: error: 'uint64_t' was not
+  declared in this scope
+  (host compiler on the ubuntu-24.04 runner is GNU 15.2.0)
+
+The patch is applied before the host build (.patch.beforehostbuild)
+so it covers BOTH the host llvm-tblgen build (where w1a03 failed) and
+the cross-compiled target LLVM build, which both compile this header.
+(Plain .patch would apply only AFTER the host build — too late.)
+
+--- a/llvm/include/llvm/ADT/SmallVector.h
++++ b/llvm/include/llvm/ADT/SmallVector.h
+@@ -19,6 +19,7 @@
+ #include <algorithm>
+ #include <cassert>
+ #include <cstddef>
++#include <cstdint>
+ #include <cstdlib>
+ #include <cstring>
+ #include <functional>
