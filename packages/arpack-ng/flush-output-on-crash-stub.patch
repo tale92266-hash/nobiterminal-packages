@@ -1,0 +1,45 @@
+# NobiTerminal fork fix (2026-11-29, stub trial): the NDK r30 flang toolchain's
+# libflang_rt.runtime.a is built WITHOUT -fPIC, so its formatted-I/O objects
+# (utf.cpp.o, unit.cpp.o, binary-to-decimal.cpp.o) cannot link into a shared
+# library (ld.lld: "recompile with -fPIC"). The puller-chain trace (C1r2 log
+# job-140055972480.log + nm graph over the exact r30 runtime archive) proved
+# the chain is: arpack .o -> _FortranACharacterCompareScalar1 -> character.cpp.o
+# -> terminator.cpp.o -> io::FlushOutputOnCrash -> external-unit.cpp.o -> the
+# I/O cluster. terminator.cpp.o has EXACTLY ONE undefined symbol resolving
+# into the I/O cluster: FlushOutputOnCrash. Defining that one function as a
+# no-op object inside libarpack makes the linker resolve terminator's
+# reference from the stub, so external-unit.cpp.o and the whole I/O cluster
+# (incl. the 3 non-PIC members) are never pulled. The stub only ever executes
+# on a runtime crash/check-failure path; arpack does no I/O, so there is
+# nothing to flush -- harmless. The no-debug-io.patch (all 178 WRITEs removed)
+# is KEPT: Fortran WRITE statements lower to _FortranAio* runtime calls defined
+# in io-api-minimal.cpp.o (inside the I/O cluster), so restoring the WRITEs
+# would re-pull the bad members through a path this stub cannot cut.
+diff -ruN orig/CMakeLists.txt patched/CMakeLists.txt
+--- orig/CMakeLists.txt	2023-10-14 11:55:37.000000000 +0000
++++ patched/CMakeLists.txt	2026-11-29 09:50:49.922878771 +0000
+@@ -4,7 +4,7 @@
+    set (CMAKE_BUILD_TYPE Release CACHE STRING "Build type")
+ endif ()
+ 
+-project(arpack C Fortran)
++project(arpack C CXX Fortran)
+ 
+ set(arpack_ng_MAJOR_VERSION 3)
+ set(arpack_ng_MINOR_VERSION 9)
+@@ -386,7 +386,7 @@
+ endif()
+ 
+ # use -DBUILD_SHARED_LIBS=ON|OFF to control static/shared
+-add_library(arpack ${arpackutil_STAT_SRCS} ${arpacksrc_STAT_SRCS} ${arpacksrc_ICB})
++add_library(arpack ${arpackutil_STAT_SRCS} ${arpacksrc_STAT_SRCS} ${arpacksrc_ICB} ${arpack_SOURCE_DIR}/nobi-flush-output-on-crash-stub.cpp)
+ 
+ target_link_libraries(arpack
+   PUBLIC
+diff -ruN orig/nobi-flush-output-on-crash-stub.cpp patched/nobi-flush-output-on-crash-stub.cpp
+--- orig/nobi-flush-output-on-crash-stub.cpp	1970-01-01 00:00:00.000000000 +0000
++++ patched/nobi-flush-output-on-crash-stub.cpp	2026-11-29 09:50:49.830528389 +0000
+@@ -0,0 +1,3 @@
++namespace Fortran { namespace runtime { class Terminator; namespace io {
++void FlushOutputOnCrash(const Terminator&) {}
++}}}
