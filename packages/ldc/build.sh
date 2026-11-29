@@ -69,6 +69,31 @@ termux_step_post_get_source() {
 
 	LLVM_TRIPLE=${TERMUX_HOST_PLATFORM/-/--}
 	if [ $TERMUX_ARCH = arm ]; then LLVM_TRIPLE=${LLVM_TRIPLE/arm-/armv7a-}; fi
+
+	# Bootstrap ldmd2/ldc2 (ldc2-1.30.0-linux-x86_64) link libicuuc.so.74
+	# + libicudata.so.74, but the build image is now Ubuntu 26.04, which
+	# ships ICU 78 only — run 46170778257 failed at FindDCompiler.cmake:68
+	# ("math cannot parse *1000+") because the loader could not start
+	# ldmd2. Bundle just the two .so.74 files from the Ubuntu 24.04
+	# (noble) libicu74 package and point the loader at them for every
+	# bootstrap invocation below (both are symlinks to their .so.74.2
+	# files, so copy all four entries with cp -a).
+	local ICU74_DEB_URL="http://archive.ubuntu.com/ubuntu/pool/main/i/icu/libicu74_74.2-1ubuntu3_amd64.deb"
+	local ICU74_DEB_SHA256="d29c97a21a3e3254731cfac186e4d4e611e5e67d2c9a0430f6acfbd9acaefa2e"
+	local ICU74_DEB="${TERMUX_PKG_TMPDIR}/libicu74_74.2-1ubuntu3_amd64.deb"
+	local ICU74_DIR="${TERMUX_PKG_TMPDIR}/icu74"
+	if [ ! -d "$ICU74_DIR" ]; then
+		termux_download "$ICU74_DEB_URL" "$ICU74_DEB" "$ICU74_DEB_SHA256"
+		mkdir -p "$ICU74_DIR"
+		dpkg-deb -x "$ICU74_DEB" "$TERMUX_PKG_TMPDIR/icu74-extract"
+		cp -a "$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74" \
+			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74.2" \
+			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74" \
+			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74.2" \
+			"$ICU74_DIR/"
+		rm -rf "$TERMUX_PKG_TMPDIR/icu74-extract"
+	fi
+	export LD_LIBRARY_PATH="$ICU74_DIR${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 }
 
 _setup_cmake_3() {
@@ -199,6 +224,11 @@ termux_step_post_configure() {
 
 	LDC_PATH=$TERMUX_PKG_SRCDIR/ldc2-$TERMUX_PKG_VERSION-linux-x86_64
 	DMD=$LDC_PATH/bin/ldmd2
+
+	# Re-export the bundled ICU74 libs for the bootstrap ldmd2
+	# invocation below (set up in termux_step_post_get_source, run
+	# 46170778257); harmless no-op if the step environment was kept.
+	export LD_LIBRARY_PATH="$TERMUX_PKG_TMPDIR/icu74${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 
 	TERMUX_PKG_EXTRA_CONFIGURE_ARGS=" -DLLVM_ROOT_DIR=$LLVM_INSTALL_DIR \
 		-DD_COMPILER=$DMD \
