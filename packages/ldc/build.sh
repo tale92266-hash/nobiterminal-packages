@@ -70,30 +70,44 @@ termux_step_post_get_source() {
 	LLVM_TRIPLE=${TERMUX_HOST_PLATFORM/-/--}
 	if [ $TERMUX_ARCH = arm ]; then LLVM_TRIPLE=${LLVM_TRIPLE/arm-/armv7a-}; fi
 
-	# Bootstrap ldmd2/ldc2 (ldc2-1.30.0-linux-x86_64) link libicuuc.so.74
-	# + libicudata.so.74, but the build image is now Ubuntu 26.04, which
-	# ships ICU 78 only — run 46170778257 failed at FindDCompiler.cmake:68
-	# ("math cannot parse *1000+") because the loader could not start
-	# ldmd2. Bundle just the two .so.74 files from the Ubuntu 24.04
-	# (noble) libicu74 package and point the loader at them for every
-	# bootstrap invocation below (both are symlinks to their .so.74.2
-	# files, so copy all four entries with cp -a).
+	# Bootstrap ldmd2/ldc2 (ldc2-1.30.0-linux-x86_64) link libraries the
+	# Ubuntu 26.04 build image no longer ships: libicuuc.so.74 +
+	# libicudata.so.74 (26.04 ships ICU 78 only; run 46170778257 failed
+	# at FindDCompiler.cmake:68 because the loader could not start
+	# ldmd2) and libxml2.so.2 (26.04 ships libxml2.so.16 only — SONAME
+	# bump in libxml2 2.12+; run 46227725050 failed at the same
+	# FindDCompiler step with the ICU74 bundle already in place).
+	# Bundle just these three libraries from the Ubuntu 24.04 (noble)
+	# packages and point the loader at them for every bootstrap
+	# invocation below. The .so.74/.so.2 files are symlinks to their
+	# versioned targets, so copy all six entries with cp -a.
+	# (libxml2.so.2 itself needs libicuuc.so.74 — also bundled here;
+	# everything else it needs is unversioned and present on 26.04.)
 	local ICU74_DEB_URL="http://archive.ubuntu.com/ubuntu/pool/main/i/icu/libicu74_74.2-1ubuntu3_amd64.deb"
 	local ICU74_DEB_SHA256="d29c97a21a3e3254731cfac186e4d4e611e5e67d2c9a0430f6acfbd9acaefa2e"
+	local LIBXML2_DEB_URL="http://archive.ubuntu.com/ubuntu/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3ubuntu3_amd64.deb"
+	local LIBXML2_DEB_SHA256="8c4efd7abe155df3cf0f9b64d659f2d866215785f8e8c44234fbb341d58cc967"
 	local ICU74_DEB="${TERMUX_PKG_TMPDIR}/libicu74_74.2-1ubuntu3_amd64.deb"
-	local ICU74_DIR="${TERMUX_PKG_TMPDIR}/icu74"
-	if [ ! -d "$ICU74_DIR" ]; then
+	local LIBXML2_DEB="${TERMUX_PKG_TMPDIR}/libxml2_2.9.14+dfsg-1.3ubuntu3_amd64.deb"
+	local BOOTSTRAP_LIBS_DIR="${TERMUX_PKG_TMPDIR}/bootstrap-libs"
+	if [ ! -d "$BOOTSTRAP_LIBS_DIR" ]; then
 		termux_download "$ICU74_DEB_URL" "$ICU74_DEB" "$ICU74_DEB_SHA256"
-		mkdir -p "$ICU74_DIR"
-		dpkg-deb -x "$ICU74_DEB" "$TERMUX_PKG_TMPDIR/icu74-extract"
-		cp -a "$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74" \
-			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74.2" \
-			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74" \
-			"$TERMUX_PKG_TMPDIR/icu74-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74.2" \
-			"$ICU74_DIR/"
-		rm -rf "$TERMUX_PKG_TMPDIR/icu74-extract"
+		mkdir -p "$BOOTSTRAP_LIBS_DIR"
+		dpkg-deb -x "$ICU74_DEB" "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract"
+		cp -a "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74" \
+			"$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libicuuc.so.74.2" \
+			"$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74" \
+			"$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libicudata.so.74.2" \
+			"$BOOTSTRAP_LIBS_DIR/"
+		rm -rf "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract"
+		termux_download "$LIBXML2_DEB_URL" "$LIBXML2_DEB" "$LIBXML2_DEB_SHA256"
+		dpkg-deb -x "$LIBXML2_DEB" "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract"
+		cp -a "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libxml2.so.2" \
+			"$TERMUX_PKG_TMPDIR/bootstrap-libs-extract/usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14" \
+			"$BOOTSTRAP_LIBS_DIR/"
+		rm -rf "$TERMUX_PKG_TMPDIR/bootstrap-libs-extract"
 	fi
-	export LD_LIBRARY_PATH="$ICU74_DIR${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+	export LD_LIBRARY_PATH="$BOOTSTRAP_LIBS_DIR${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 }
 
 _setup_cmake_3() {
@@ -225,10 +239,10 @@ termux_step_post_configure() {
 	LDC_PATH=$TERMUX_PKG_SRCDIR/ldc2-$TERMUX_PKG_VERSION-linux-x86_64
 	DMD=$LDC_PATH/bin/ldmd2
 
-	# Re-export the bundled ICU74 libs for the bootstrap ldmd2
-	# invocation below (set up in termux_step_post_get_source, run
-	# 46170778257); harmless no-op if the step environment was kept.
-	export LD_LIBRARY_PATH="$TERMUX_PKG_TMPDIR/icu74${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+	# Re-export the bundled bootstrap libs for the ldmd2 invocation
+	# below (set up in termux_step_post_get_source, runs 46170778257 +
+	# 46227725050); harmless no-op if the step environment was kept.
+	export LD_LIBRARY_PATH="$TERMUX_PKG_TMPDIR/bootstrap-libs${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 
 	TERMUX_PKG_EXTRA_CONFIGURE_ARGS=" -DLLVM_ROOT_DIR=$LLVM_INSTALL_DIR \
 		-DD_COMPILER=$DMD \
