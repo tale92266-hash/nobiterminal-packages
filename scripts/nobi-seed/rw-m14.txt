@@ -1,0 +1,4 @@
+# ready-wave seed m14 targets=glab-cli,algernon,lego
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
