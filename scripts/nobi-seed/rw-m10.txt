@@ -1,0 +1,142 @@
+# ready-wave seed m10 targets=chezmoi,llama-cpp,prowlarr
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG brotli 1.2.1-1 db37986703511be40ce60036f389157c198dd14d66fe97256bc05b665c64c7aa https://tale92266-hash.github.io/nobiterminal-repo/./brotli_1.2.1-1_aarch64.deb
+PKG c-ares 1.34.9-1 e3c35409a4ed0b284d50ee06663d1eaf2f548e780369c9f08f7895ff75d7cf14 https://tale92266-hash.github.io/nobiterminal-repo/./c-ares_1.34.9-1_aarch64.deb
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG aspnetcore-runtime-10.0 10.0.15-2 1a3d729d7fb4040858a589d588c3c6f5cbfb24dd1c0c9e6b560817d6c949ca8a https://tale92266-hash.github.io/nobiterminal-repo-11/./aspnetcore-runtime-10.0_10.0.15-2_aarch64.deb
+PKG aspnetcore-runtime-dbg-10.0 10.0.15-2 ee4da8bb0fa65d4b7d529a07d420a5b307c8dd96077356a97abd8c52d293d74d https://tale92266-hash.github.io/nobiterminal-repo-11/./aspnetcore-runtime-dbg-10.0_10.0.15-2_aarch64.deb
+PKG aspnetcore-targeting-pack-10.0 10.0.15-2 b8aac3cef8483cd17714664b44453fbd9ac28c4e8997a43ec392f87cb06faacb https://tale92266-hash.github.io/nobiterminal-repo-11/./aspnetcore-targeting-pack-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-apphost-pack-10.0 10.0.15-2 5100f1eaf709c61c28a14445e0b4c705c33e4f1a25583f4a6858b2fa1afc2b07 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-apphost-pack-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-host-10.0 10.0.15-2 2588fe32795a3e79aed369c3c289f0b4bdb24463bf17e28d980a2140869bb1ee https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-host-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-hostfxr-10.0 10.0.15-2 aae28a06fbb08a30c45e4afeac7604b8d6d7656f81bb77239f076e5d7f3c7bd9 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-hostfxr-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-runtime-10.0 10.0.15-2 439825a740ba6c879d6f5ce24ffb7b6d93cc2e3914a1f1fe844638bc29979326 https://github.com/tale92266-hash/nobiterminal-repo/releases/download/bigfiles-v23/dotnet-runtime-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-runtime-dbg-10.0 10.0.15-2 f8a5bfa400da9e2ccb33bc32b97945f78f181879453c6ff6430820fe77648927 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-runtime-dbg-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-sdk-10.0 10.0.15-2 bee7bc96a21bfd280fa277fda7bce58787de90ab45d92c59939ef4ad711a02ad https://github.com/tale92266-hash/nobiterminal-repo/releases/download/bigfiles-v23/dotnet-sdk-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-sdk-dbg-10.0 10.0.15-2 e2b12eca306fca4ccb05861e0796000a0934107b4c4d1a62e25f5ef8267ffd04 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-sdk-dbg-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-targeting-pack-10.0 10.0.15-2 fd66e81b36e2f4fb4ab7120249a311edf2db08598466fa24e457332ad7b051e6 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-targeting-pack-10.0_10.0.15-2_aarch64.deb
+PKG dotnet-templates-10.0 10.0.15-2 5144dbf1666e935213675c957d33acb70bd879d1ad798ed9a2ae6e3f6be0dc08 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet-templates-10.0_10.0.15-2_aarch64.deb
+PKG dotnet10.0 10.0.15-2 280df4c78bd5ad2e49f84f80aabb32b1ce13624643dd648400dac3c90dd40000 https://tale92266-hash.github.io/nobiterminal-repo-11/./dotnet10.0_10.0.15-2_aarch64.deb
+PKG krb5 1.22.2-1 bb44b4b610b9398176ddee3a7609b6c672e61ec1a85bdc08e5f6277ca40072de https://tale92266-hash.github.io/nobiterminal-repo/./krb5_1.22.2-1_aarch64.deb
+PKG libandroid-glob 0.6-4 3d3bd53558687c6d3bad9bf5d6d24b1e2b798a8e2cd6ac3f5ef4ecf3a34676b2 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-glob_0.6-4_aarch64.deb
+PKG libandroid-glob-static 0.6-4 f49231db7dbd11df238ad0f1be9c9c4320631f7387430700b8e0a9e067436d46 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-glob-static_0.6-4_aarch64.deb
+PKG libandroid-spawn 0.3-1 5d698b6939c561e3b07e5301ffe61d092f4bac23c592a8211b26d6c317c844cb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn_0.3-1_aarch64.deb
+PKG libandroid-spawn-static 0.3-1 e7071b4727c0a150f24d78f648fb4a61909aab38b279daff8951650942303bfb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn-static_0.3-1_aarch64.deb
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG curl 8.23.0-1 33ec8ec02963a3037713b30701961536a238f2c427e50c34789b07de1b3f2232 https://tale92266-hash.github.io/nobiterminal-repo/./curl_8.23.0-1_aarch64.deb
+PKG libcurl 8.23.0-1 8aeff1f38d9fb62198afd26830fe26c2f463081b16b94575cb530dfb91727c14 https://tale92266-hash.github.io/nobiterminal-repo/./libcurl_8.23.0-1_aarch64.deb
+PKG libcurl-static 8.23.0-1 9a5bc051b3b12c0d980df90c27fa9115522bb204a684c691721074852b16aa38 https://tale92266-hash.github.io/nobiterminal-repo/./libcurl-static_8.23.0-1_aarch64.deb
+PKG db 18.1.40-7 4d64f54bee22f2844c7a836d022c9d92439670be826c83b1ad9251a8a7aa7fd0 https://tale92266-hash.github.io/nobiterminal-repo/./db_18.1.40-7_aarch64.deb
+PKG libdb 18.1.40-7 1d2b220ddf7b7786d9ed66618cfc2fa9a1423d2fbff40a752154887bb2bf3352 https://tale92266-hash.github.io/nobiterminal-repo/./libdb_18.1.40-7_aarch64.deb
+PKG libdb-static 18.1.40-7 c92f46d685d88435d555479905075dcba005c5283cfc112607547adcfed2891b https://tale92266-hash.github.io/nobiterminal-repo/./libdb-static_18.1.40-7_aarch64.deb
+PKG libesqlite3 3.49.1.20250307-1 e1c91ecde2dc0bf448b71b75f6d93250e6b0b576405655f9d7aad0d13f208988 https://tale92266-hash.github.io/nobiterminal-repo-4/./libesqlite3_3.49.1.20250307-1_aarch64.deb
+PKG libffi 3.8.3-1 51f8f553ba305a701ccc3e93fd20bb6043df97f61cf5b0ae7ac1fe2c776a12f0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi_3.8.3-1_aarch64.deb
+PKG libffi-static 3.8.3-1 375521a1b0fd0f89104f0657eba17e04df7d429a95bf690b479f631af40b384c https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi-static_3.8.3-1_aarch64.deb
+PKG icu-devtools 79.1-1 44bc64ae5a389044d06dcc0c5614e1c7baa2ef100665f722282a81067d450586 https://tale92266-hash.github.io/nobiterminal-repo-8/./icu-devtools_79.1-1_aarch64.deb
+PKG libicu 79.1-1 7a8a3210b25e343bf3a846b95c277fa853899df84bcda26baefcd91e3c81389f https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu_79.1-1_aarch64.deb
+PKG libicu-static 79.1-1 5929242103c11a778e5cbbacf3f574bff74c1544fa67ef0ba2775e7105570160 https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu-static_79.1-1_aarch64.deb
+PKG libnghttp2 1.71.0-1 0517c3ebbcfbdc16f54def4b145c5285eb543bc025ae94141151fbc4f444fafd https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp2_1.71.0-1_aarch64.deb
+PKG libnghttp2-static 1.71.0-1 2850ca336eefaa9251b8d363c3374ede691a0a58dc049530a5e58b1405520134 https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp2-static_1.71.0-1_aarch64.deb
+PKG libnghttp3 1.19.0-1 0640ca9de1cfb15be8caf2ee642723a9999ff16064a949897e7be5ce640490a3 https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp3_1.19.0-1_aarch64.deb
+PKG libnghttp3-static 1.19.0-1 b5ccf791409033835a0ed475bc07ed8a6246d2f06623aaa0f473f2e6b0398c87 https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp3-static_1.19.0-1_aarch64.deb
+PKG libngtcp2 1.26.0-1 d79630c426fe711c83020dc07fc16515592dacdd12cfc9c43f292ab637585d4f https://tale92266-hash.github.io/nobiterminal-repo-8/./libngtcp2_1.26.0-1_aarch64.deb
+PKG libngtcp2-static 1.26.0-1 4f531b633fa6be055578f57cddc6fe2dab706f77b242b032aa984009d696f0b1 https://tale92266-hash.github.io/nobiterminal-repo-8/./libngtcp2-static_1.26.0-1_aarch64.deb
+PKG libresolv-wrapper 1.1.8-1 08c93459341c442057ebefb83ee08e9fbf592fb18e38f73cee4d22a7094fb974 https://tale92266-hash.github.io/nobiterminal-repo/./libresolv-wrapper_1.1.8-1_aarch64.deb
+PKG libsqlite 3.55.0-1 1198d2f8061c2187a465c200a16b283c9093ccfba5ee79c7792e44a3610f7ea0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite_3.55.0-1_aarch64.deb
+PKG libsqlite-static 3.55.0-1 419d061e93758236649ee3844454c12d2f155617a268e6100f3f3bae6ea120a3 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-static_3.55.0-1_aarch64.deb
+PKG libsqlite-tcl 3.55.0-1 422f8edf8c4bd1bf24a67e1fb4166b82a163757b6d293c25cf44ae565f14f8d6 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-tcl_3.55.0-1_aarch64.deb
+PKG sqlite 3.55.0-1 7aa4a36d28aee22e7a53d21386de3f35368f2f07adc466f32d07bd5d2871510a https://tale92266-hash.github.io/nobiterminal-repo-13/./sqlite_3.55.0-1_aarch64.deb
+PKG libssh2 1.11.1-3 147b7e7cda7917d8523723f3fe78251b1a1e6693b0ba70951cf96d5e3745338d https://tale92266-hash.github.io/nobiterminal-repo/./libssh2_1.11.1-3_aarch64.deb
+PKG libssh2-static 1.11.1-3 8c4d79625b0bf75b1a695b76313e2f10c364952bcb572560b02209e7df214074 https://tale92266-hash.github.io/nobiterminal-repo/./libssh2-static_1.11.1-3_aarch64.deb
+PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ocl-icd 2.3.5-1 f206476bb94ac31ea391c17f1bd9aecc35304d245cf2fb766da04159dce01ede https://tale92266-hash.github.io/nobiterminal-repo-2/./ocl-icd_2.3.5-1_aarch64.deb
+PKG opencl-headers 2026.05.29-1 7404d93e28b89c39ba316d819159a2f0cb3e4791c29bd4b4145401bbcc3c8f25 https://tale92266-hash.github.io/nobiterminal-repo-5/./opencl-headers_2026.05.29-1_all.deb
+PKG openssl 1:3.6.5-1 fe95e20e4c1fdcd70c5f2be80a14d3f099324f2a57694c32536d4da15b9c7037 https://tale92266-hash.github.io/nobiterminal-repo/./openssl_1:3.6.5-1_aarch64.deb
+PKG openssl-static 1:3.6.5-1 400cee31465efba5bde5d6e17043c6a668d20ce072408f9cc03349e889fa18c1 https://tale92266-hash.github.io/nobiterminal-repo/./openssl-static_1:3.6.5-1_aarch64.deb
+PKG openssl-tool 1:3.6.5-1 c5e34216ddb43fec8445d6d4d1060a9837c22f1a4bfb6580b8bc5e8b92bc697b https://tale92266-hash.github.io/nobiterminal-repo/./openssl-tool_1:3.6.5-1_aarch64.deb
+PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
+PKG readline-static 8.3.6-1 91f45339fb9b4450292bb6aa7f7dbcd0863a2ba5703c687b8e757f4df047e174 https://tale92266-hash.github.io/nobiterminal-repo/./readline-static_8.3.6-1_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+PKG spirv-headers 1.4.363.0-1 7784afd899a2a2361303f87e2b61eabc85748efa08f4cda92919773b968b9166 https://tale92266-hash.github.io/nobiterminal-repo-6/./spirv-headers_1.4.363.0-1_all.deb
+PKG tcl 9.1.0-1 9ddc4dc629c8e931c04691b3799d8cf17e84e3428bc838cb10a73ac8ff51fbaf https://tale92266-hash.github.io/nobiterminal-repo-13/./tcl_9.1.0-1_aarch64.deb
+PKG vulkan-headers 1.4.370-1 00e05253ae155b3d92a5d44c79c5597b3d40259ce7d66ba0f7c893a67fd8974c https://tale92266-hash.github.io/nobiterminal-repo-13/./vulkan-headers_1.4.370-1_all.deb
+PKG yarn 1.22.22-1 42838932219135fae50ed6cb7cda776f76369679938f489046d17ba0afb824e6 https://tale92266-hash.github.io/nobiterminal-repo/./yarn_1.22.22-1_all.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+MARKER aspnetcore-runtime-10.0 10.0.15-2
+MARKER aspnetcore-runtime-dbg-10.0 10.0.15-2
+MARKER aspnetcore-targeting-pack-10.0 10.0.15-2
+MARKER brotli 1.2.1-1
+MARKER c-ares 1.34.9-1
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER curl 8.23.0-1
+MARKER db 18.1.40-7
+MARKER dotnet-apphost-pack-10.0 10.0.15-2
+MARKER dotnet-host-10.0 10.0.15-2
+MARKER dotnet-hostfxr-10.0 10.0.15-2
+MARKER dotnet-runtime-10.0 10.0.15-2
+MARKER dotnet-runtime-dbg-10.0 10.0.15-2
+MARKER dotnet-sdk-10.0 10.0.15-2
+MARKER dotnet-sdk-dbg-10.0 10.0.15-2
+MARKER dotnet-targeting-pack-10.0 10.0.15-2
+MARKER dotnet-templates-10.0 10.0.15-2
+MARKER dotnet10.0 10.0.15-2
+MARKER icu-devtools 79.1-1
+MARKER krb5 1.22.2-1
+MARKER libandroid-glob 0.6-4
+MARKER libandroid-glob-static 0.6-4
+MARKER libandroid-spawn 0.3-1
+MARKER libandroid-spawn-static 0.3-1
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libc++ 30-1
+MARKER libcurl 8.23.0-1
+MARKER libcurl-static 8.23.0-1
+MARKER libdb 18.1.40-7
+MARKER libdb-static 18.1.40-7
+MARKER libesqlite3 3.49.1.20250307-1
+MARKER libffi 3.8.3-1
+MARKER libffi-static 3.8.3-1
+MARKER libicu 79.1-1
+MARKER libicu-static 79.1-1
+MARKER libnghttp2 1.71.0-1
+MARKER libnghttp2-static 1.71.0-1
+MARKER libnghttp3 1.19.0-1
+MARKER libnghttp3-static 1.19.0-1
+MARKER libngtcp2 1.26.0-1
+MARKER libngtcp2-static 1.26.0-1
+MARKER libresolv-wrapper 1.1.8-1
+MARKER libsqlite 3.55.0-1
+MARKER libsqlite-static 3.55.0-1
+MARKER libsqlite-tcl 3.55.0-1
+MARKER libssh2 1.11.1-3
+MARKER libssh2-static 1.11.1-3
+MARKER ncurses 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
+MARKER ocl-icd 2.3.5-1
+MARKER opencl-headers 2026.05.29-1
+MARKER openssl 1:3.6.5-1
+MARKER openssl-static 1:3.6.5-1
+MARKER openssl-tool 1:3.6.5-1
+MARKER readline 8.3.6-1
+MARKER readline-static 8.3.6-1
+MARKER resolv-conf 1.3-2
+MARKER spirv-headers 1.4.363.0-1
+MARKER sqlite 3.55.0-1
+MARKER tcl 9.1.0-1
+MARKER vulkan-headers 1.4.370-1
+MARKER yarn 1.22.22-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1

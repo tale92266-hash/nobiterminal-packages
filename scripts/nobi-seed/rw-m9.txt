@@ -1,0 +1,4 @@
+# ready-wave seed m9 targets=buf,uv,pyrefly
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

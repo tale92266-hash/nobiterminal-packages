@@ -1,0 +1,4 @@
+# ready-wave seed m12 targets=mediamtx,harper,fresh-editor
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
