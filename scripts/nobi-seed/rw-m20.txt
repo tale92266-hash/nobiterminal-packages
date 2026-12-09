@@ -1,0 +1,14 @@
+# ready-wave seed m20 targets=turbopack,clvk,dnscontrol
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG vulkan-headers 1.4.370-1 00e05253ae155b3d92a5d44c79c5597b3d40259ce7d66ba0f7c893a67fd8974c https://tale92266-hash.github.io/nobiterminal-repo-13/./vulkan-headers_1.4.370-1_all.deb
+PKG vulkan-loader-android 30-1 806899445e5b6b03dd8f729ca093050021f6ca1a3d1786b1014620f0f82c868b https://tale92266-hash.github.io/nobiterminal-repo-6/./vulkan-loader-android_30-1_aarch64.deb
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER libc++ 30-1
+MARKER vulkan-headers 1.4.370-1
+MARKER vulkan-loader-android 30-1
