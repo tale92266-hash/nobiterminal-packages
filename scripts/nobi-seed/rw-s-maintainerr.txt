@@ -63,6 +63,8 @@ PKG harfbuzz 15.2.0-1 30de7ef0c599309ed28d44fee8cb1e1f166aa68d9fdf257b1f3c4c9f3f
 PKG harfbuzz-icu 15.2.0-1 ddc571405c80373c4a1a0478a32ca2869c5fdbd54c60992ec74d8bdff3afa843 https://tale92266-hash.github.io/nobiterminal-repo-12/./harfbuzz-icu_15.2.0-1_aarch64.deb
 PKG harfbuzz-utils 15.2.0-1 64e1c43256f834b8c5e61fdc98b018c70640c6d3b6b4ac6e0cd4c25195f945a1 https://tale92266-hash.github.io/nobiterminal-repo-12/./harfbuzz-utils_15.2.0-1_aarch64.deb
 PKG highway 1.4.0-2 18e3011c34231a3e7da899e199ac8e0ae59b3d6f7480256fb450fc2b6904cdcc https://tale92266-hash.github.io/nobiterminal-repo-2/./highway_1.4.0-2_aarch64.deb
+PKG imagemagick 7.1.2.37-1 fc2ed00bd2e0fe3e26531d913ac10d762744d4bcb0d343ec07d1045d5ceacf41 https://tale92266-hash.github.io/nobiterminal-repo-14/./imagemagick_7.1.2.37-1_aarch64.deb
+PKG imagemagick-static 7.1.2.37-1 fd53ed593d1026dd775aad2e13620e3b7111de12777f329cb01aee5b52b5b699 https://tale92266-hash.github.io/nobiterminal-repo-14/./imagemagick-static_7.1.2.37-1_aarch64.deb
 PKG imath 3.2.3-1 42394dbb366e252ffb66a229e20c702ff38998e22e667db1b4198f7538805d98 https://tale92266-hash.github.io/nobiterminal-repo-2/./imath_3.2.3-1_aarch64.deb
 PKG jbig2dec 0.20-3 5b2fc0b2781010ba992d7f1fe478b20e4d947efbdd6008e68a2916c266eedef0 https://tale92266-hash.github.io/nobiterminal-repo-2/./jbig2dec_0.20-3_aarch64.deb
 PKG jbig2dec-static 0.20-3 db1686bb9fee497b5e8f7b20d08cee59a8a18713d3df48f5fcc1920c78a729b7 https://tale92266-hash.github.io/nobiterminal-repo-2/./jbig2dec-static_0.20-3_aarch64.deb
@@ -343,6 +345,8 @@ MARKER harfbuzz-utils 15.2.0-1
 MARKER highway 1.4.0-2
 MARKER iconv 1.19.1-1
 MARKER icu-devtools 79.1-1
+MARKER imagemagick 7.1.2.37-1
+MARKER imagemagick-static 7.1.2.37-1
 MARKER imath 3.2.3-1
 MARKER jbig2dec 0.20-3
 MARKER jbig2dec-static 0.20-3

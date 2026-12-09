@@ -22,6 +22,7 @@ PKG dbus 1.16.4-1 1f843b501eab9dfbba103cc2b3629c619c3c109cedd21df07955e81f50af52
 PKG dialog 1.3-20260721-1 8a7b16af2c01f6b969dd64f7791fd0610fb901d3206e44a6ec3eb4ebaaf1c17d https://tale92266-hash.github.io/nobiterminal-repo-6/./dialog_1.3-20260721-1_aarch64.deb
 PKG dialog-static 1.3-20260721-1 4d52055f6ab5bf977612adf697671d8bfd82ffcefd9ce50dc9e875f69b5c6788 https://tale92266-hash.github.io/nobiterminal-repo-6/./dialog-static_1.3-20260721-1_aarch64.deb
 PKG doxygen 1.18.0-1 f8f96c8d99a2370e1102805094c8d7ba73733705bd9e1000447ce731caf14970 https://tale92266-hash.github.io/nobiterminal-repo-2/./doxygen_1.18.0-1_aarch64.deb
+PKG ffmpeg 9.1-4 e289bf12d019e418004efc4b04173ab1f05d6850e8b7e6189465e2a12070288d https://tale92266-hash.github.io/nobiterminal-repo-14/./ffmpeg_9.1-4_aarch64.deb
 PKG fftw 3.3.11-1 3ae7bec98717b7d6c9dd36e9ae5ff42faf90a25313fade7504dce4bbb38eac06 https://tale92266-hash.github.io/nobiterminal-repo/./fftw_3.3.11-1_aarch64.deb
 PKG fftw-static 3.3.11-1 81e28d0102b5704a5e427479603929191cc7be64ad139133d59129315284a0c0 https://tale92266-hash.github.io/nobiterminal-repo/./fftw-static_3.3.11-1_aarch64.deb
 PKG findutils 4.11.0-1 108b6958375df109c93294000644f3c09e5a71bad7936718d6ebe76fef282775 https://tale92266-hash.github.io/nobiterminal-repo/./findutils_4.11.0-1_aarch64.deb
@@ -320,6 +321,7 @@ MARKER dialog 1.3-20260721-1
 MARKER dialog-static 1.3-20260721-1
 MARKER doxygen 1.18.0-1
 MARKER fdisk 2.42.4-1
+MARKER ffmpeg 9.1-4
 MARKER fftw 3.3.11-1
 MARKER fftw-static 3.3.11-1
 MARKER findutils 4.11.0-1
