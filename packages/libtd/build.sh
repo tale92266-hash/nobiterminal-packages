@@ -3,7 +3,7 @@ TERMUX_PKG_DESCRIPTION="Library for building Telegram clients"
 TERMUX_PKG_LICENSE="BSL-1.0"
 TERMUX_PKG_MAINTAINER="@termux"
 # Upstream does not seem to do tagged releases since 1.8.0
-TERMUX_PKG_VERSION=1.8.70
+TERMUX_PKG_VERSION="1.8.71"
 TERMUX_PKG_REVISION=1
 _COMMIT_HASH=23383aef218a3123f02b744bfa91bde21056a814
 TERMUX_PKG_SRCURL=https://github.com/tdlib/td/archive/${_COMMIT_HASH}.tar.gz
