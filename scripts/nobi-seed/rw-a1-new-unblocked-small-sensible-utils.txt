@@ -1,0 +1,4 @@
+# ready-wave seed a1-new-unblocked-small-sensible-utils targets=sensible-utils
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
