@@ -1,0 +1,10 @@
+# ready-wave seed l6-gnustep-make targets=gnustep-make
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libobjc2 2.3-2 7a046fbb8b29eb5f09dba6e67db7a6c42076c614809e4115f995b164a9a0e2f3 https://tale92266-hash.github.io/nobiterminal-repo-3/./libobjc2_2.3-2_aarch64.deb
+PKG robin-map 1.4.1-1 a903072cdc2178cc149abd95b9b838ad028b4c91008e941d70c641a2fb854578 https://tale92266-hash.github.io/nobiterminal-repo-8/./robin-map_1.4.1-1_aarch64.deb
+MARKER libc++ 30-1
+MARKER libobjc2 2.3-2
+MARKER robin-map 1.4.1-1
