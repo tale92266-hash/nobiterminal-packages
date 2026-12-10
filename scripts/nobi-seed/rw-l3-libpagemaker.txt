@@ -27,6 +27,8 @@ PKG libiconv-static 1.19.1-1 4ec6841283a329e2d01a35ebd6b3416fc693c90e2177c2d44d8
 PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
 PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
 PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG librevenge 0.0.7-1 9e5598ab0fb12df2ec9732200cb9c3da339318c33497cdc35f7304d98baea41a https://tale92266-hash.github.io/nobiterminal-repo-14/./librevenge_0.0.7-1_aarch64.deb
+PKG librevenge-static 0.0.7-1 8ca9d34c1ce741c98595babd6a6080435a25ff09ae833c17f8373b9d39609bcb https://tale92266-hash.github.io/nobiterminal-repo-14/./librevenge-static_0.0.7-1_aarch64.deb
 PKG libsqlite 3.55.0-1 1198d2f8061c2187a465c200a16b283c9093ccfba5ee79c7792e44a3610f7ea0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite_3.55.0-1_aarch64.deb
 PKG libsqlite-static 3.55.0-1 419d061e93758236649ee3844454c12d2f155617a268e6100f3f3bae6ea120a3 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-static_3.55.0-1_aarch64.deb
 PKG libsqlite-tcl 3.55.0-1 422f8edf8c4bd1bf24a67e1fb4166b82a163757b6d293c25cf44ae565f14f8d6 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-tcl_3.55.0-1_aarch64.deb
@@ -73,6 +75,8 @@ MARKER libiconv 1.19.1-1
 MARKER libiconv-static 1.19.1-1
 MARKER liblzma 5.8.5-1
 MARKER liblzma-static 5.8.5-1
+MARKER librevenge 0.0.7-1
+MARKER librevenge-static 0.0.7-1
 MARKER libsqlite 3.55.0-1
 MARKER libsqlite-static 3.55.0-1
 MARKER libsqlite-tcl 3.55.0-1
