@@ -1,0 +1,36 @@
+# ready-wave seed l22-libgrpc targets=libgrpc
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG abseil-cpp 20260817.0-2 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93 https://tale92266-hash.github.io/nobiterminal-repo-13/./abseil-cpp_20260817.0-2_aarch64.deb
+PKG c-ares 1.34.9-1 e3c35409a4ed0b284d50ee06663d1eaf2f548e780369c9f08f7895ff75d7cf14 https://tale92266-hash.github.io/nobiterminal-repo/./c-ares_1.34.9-1_aarch64.deb
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG gflags 2.3.1-1 ef4c786340fdd43af0f1f249bc97448633b5b79458378405484bf6325cb2c648 https://tale92266-hash.github.io/nobiterminal-repo-3/./gflags_2.3.1-1_aarch64.deb
+PKG gflags-static 2.3.1-1 dcb197ab328a0b7e4d56ae01eb92077ae0943d16fb9f1a39fdb71e4dd082dd6b https://tale92266-hash.github.io/nobiterminal-repo-3/./gflags-static_2.3.1-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libprotobuf 2:36.2-2 59a7f8083200f1775aafa26daac4d32b44d3d13d2ec573e99686cae74312e85b https://tale92266-hash.github.io/nobiterminal-repo/./libprotobuf_2:36.2-2_aarch64.deb
+PKG protobuf 2:36.2-2 957c6fdd172e960de7197d94b438bb3b5fc4e77306eae4210b76a98860634a41 https://tale92266-hash.github.io/nobiterminal-repo/./protobuf_2:36.2-2_aarch64.deb
+PKG libre2 2026-12-08-1 2c8c8f11e2ad1ce4aae8117cc771d6923af88d95c7c86e9933ecdc35d9ff2917 https://tale92266-hash.github.io/nobiterminal-repo-13/./libre2_2026-12-08-1_aarch64.deb
+PKG openssl 1:3.6.5-1 fe95e20e4c1fdcd70c5f2be80a14d3f099324f2a57694c32536d4da15b9c7037 https://tale92266-hash.github.io/nobiterminal-repo/./openssl_1:3.6.5-1_aarch64.deb
+PKG openssl-static 1:3.6.5-1 400cee31465efba5bde5d6e17043c6a668d20ce072408f9cc03349e889fa18c1 https://tale92266-hash.github.io/nobiterminal-repo/./openssl-static_1:3.6.5-1_aarch64.deb
+PKG openssl-tool 1:3.6.5-1 c5e34216ddb43fec8445d6d4d1060a9837c22f1a4bfb6580b8bc5e8b92bc697b https://tale92266-hash.github.io/nobiterminal-repo/./openssl-tool_1:3.6.5-1_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+MARKER abseil-cpp 20260817.0-2
+MARKER c-ares 1.34.9-1
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER gflags 2.3.1-1
+MARKER gflags-static 2.3.1-1
+MARKER libc++ 30-1
+MARKER libprotobuf 2:36.2-2
+MARKER libre2 2026-12-08-1
+MARKER openssl 1:3.6.5-1
+MARKER openssl-static 1:3.6.5-1
+MARKER openssl-tool 1:3.6.5-1
+MARKER protobuf 2:36.2-2
+MARKER resolv-conf 1.3-2
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
