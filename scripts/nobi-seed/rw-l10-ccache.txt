@@ -1,0 +1,32 @@
+# ready-wave seed l10-ccache targets=ccache
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG binutils 2.47-1 907891a95fcf8a04f3638b5e12f81a7a0ca9bfdd329f816f1643390cea96e9ec https://tale92266-hash.github.io/nobiterminal-repo/./binutils_2.47-1_aarch64.deb
+PKG binutils-cross 2.47-1 fa10280627e580c5536e17952ba9be7e38a16487668d2927a80be34422d118c6 https://tale92266-hash.github.io/nobiterminal-repo/./binutils-cross_2.47-1_aarch64.deb
+PKG fmt 1:12.2.1-1 05594d20b7af753214627b6195e5516bb6537270fe033028413e765cd89c4b74 https://tale92266-hash.github.io/nobiterminal-repo-10/./fmt_1:12.2.1-1_aarch64.deb
+PKG libandroid-spawn 0.3-1 5d698b6939c561e3b07e5301ffe61d092f4bac23c592a8211b26d6c317c844cb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn_0.3-1_aarch64.deb
+PKG libandroid-spawn-static 0.3-1 e7071b4727c0a150f24d78f648fb4a61909aab38b279daff8951650942303bfb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn-static_0.3-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libhiredis 1.5.1-1 3d14a56347b0114a460f54fdb3d2199c190d79d4ea3339babb72d91c73807e00 https://tale92266-hash.github.io/nobiterminal-repo-12/./libhiredis_1.5.1-1_aarch64.deb
+PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
+PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
+PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+PKG pzstd 1.6.0-1 59f542c8e2cab53ee9ff55da42a7bea7a45e371c0248e6023a82b0e77c1f100c https://tale92266-hash.github.io/nobiterminal-repo-12/./pzstd_1.6.0-1_aarch64.deb
+PKG zstd 1.6.0-1 2d32d7e389f4aa647c55ffade87446f1595c5be9857e3fc1c03ef016ad84d359 https://tale92266-hash.github.io/nobiterminal-repo-12/./zstd_1.6.0-1_aarch64.deb
+MARKER binutils 2.47-1
+MARKER binutils-cross 2.47-1
+MARKER fmt 1:12.2.1-1
+MARKER libandroid-spawn 0.3-1
+MARKER libandroid-spawn-static 0.3-1
+MARKER libc++ 30-1
+MARKER libhiredis 1.5.1-1
+MARKER liblzma 5.8.5-1
+MARKER liblzma-static 5.8.5-1
+MARKER pzstd 1.6.0-1
+MARKER xz-utils 5.8.5-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
+MARKER zstd 1.6.0-1
