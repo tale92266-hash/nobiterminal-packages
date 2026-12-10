@@ -1,0 +1,4 @@
+# ready-wave seed l27-gh targets=gh
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
