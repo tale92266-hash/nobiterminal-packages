@@ -1,0 +1,10 @@
+# ready-wave seed l3-libandroid-selinux targets=libandroid-selinux
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG pcre2 10.49-1 231631e2491e4fe340f23408bda3d16755d3e2078027696ca96fc27f9b691601 https://tale92266-hash.github.io/nobiterminal-repo/./pcre2_10.49-1_aarch64.deb
+PKG pcre2-static 10.49-1 73210ef8fe3e6ab20f1fbf49eb8306c66bae933a2a0c1100125b416b7b59568f https://tale92266-hash.github.io/nobiterminal-repo/./pcre2-static_10.49-1_aarch64.deb
+PKG pcre2grep 10.49-1 5200c34ce3b01ef60a8f82f917fe1e91522b0eeac653096f435fd28ee8e801fa https://tale92266-hash.github.io/nobiterminal-repo/./pcre2grep_10.49-1_aarch64.deb
+MARKER pcre2 10.49-1
+MARKER pcre2-static 10.49-1
+MARKER pcre2grep 10.49-1
