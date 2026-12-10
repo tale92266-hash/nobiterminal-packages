@@ -1,0 +1,4 @@
+# ready-wave seed m14-glab-cli targets=glab-cli
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

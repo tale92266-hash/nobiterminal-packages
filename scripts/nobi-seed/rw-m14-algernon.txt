@@ -1,0 +1,4 @@
+# ready-wave seed m14-algernon targets=algernon
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
