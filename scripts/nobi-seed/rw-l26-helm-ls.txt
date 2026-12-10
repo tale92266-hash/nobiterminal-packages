@@ -1,0 +1,4 @@
+# ready-wave seed l26-helm-ls targets=helm-ls
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
