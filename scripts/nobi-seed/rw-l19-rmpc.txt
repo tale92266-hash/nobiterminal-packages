@@ -1,0 +1,4 @@
+# ready-wave seed l19-rmpc targets=rmpc
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
