@@ -1,0 +1,4 @@
+# ready-wave seed l27-ty targets=ty
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
