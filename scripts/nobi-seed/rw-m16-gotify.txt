@@ -1,0 +1,6 @@
+# ready-wave seed m16-gotify targets=gotify
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG yarn 1.22.22-1 42838932219135fae50ed6cb7cda776f76369679938f489046d17ba0afb824e6 https://tale92266-hash.github.io/nobiterminal-repo/./yarn_1.22.22-1_all.deb
+MARKER yarn 1.22.22-1
