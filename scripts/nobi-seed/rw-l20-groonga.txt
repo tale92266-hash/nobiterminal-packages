@@ -1,0 +1,152 @@
+# ready-wave seed l20-groonga targets=groonga
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG abseil-cpp 20260817.0-2 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93 https://tale92266-hash.github.io/nobiterminal-repo-13/./abseil-cpp_20260817.0-2_aarch64.deb
+PKG apache-orc 2.3.1-3 15570203e01355a691b975c70493774d196a406b3bb6ae373883b8f2f31e4ea4 https://tale92266-hash.github.io/nobiterminal-repo-4/./apache-orc_2.3.1-3_aarch64.deb
+PKG boost 1:1.92.0-1 38fc345b217933569b8025131ed7c25f7bf3602b18289eff18a841376c4c129b https://tale92266-hash.github.io/nobiterminal-repo-4/./boost_1:1.92.0-1_aarch64.deb
+PKG boost-headers 1:1.92.0-1 aa7eff1fd0b2d4210a8ac13403b1409d51334f50b3c8dde57d90f57b427d5ba9 https://tale92266-hash.github.io/nobiterminal-repo-4/./boost-headers_1:1.92.0-1_all.deb
+PKG boost-static 1:1.92.0-1 2bc7217e021fe6982360f8e0503132f90b06de30e2d6b28c7f8a204c6f65c31d https://tale92266-hash.github.io/nobiterminal-repo-4/./boost-static_1:1.92.0-1_aarch64.deb
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG gdbm 1.26-2 0eff11badadee5ef8d3e7d52b78a124e06184fc29638009c57a9ba7b6297b623 https://tale92266-hash.github.io/nobiterminal-repo/./gdbm_1.26-2_aarch64.deb
+PKG gdbm-static 1.26-2 594cfb28261a1440b993c2721c237a3186d9f73f39c2d389f9a335aeb50fbd7d https://tale92266-hash.github.io/nobiterminal-repo/./gdbm-static_1.26-2_aarch64.deb
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+PKG libandroid-execinfo-static 0.1-4 3585b3401ab727acae1ac93dce65b52dbc38d36b38f97b3f77d8e70f453575ef https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo-static_0.1-4_aarch64.deb
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG libandroid-wordexp 0.1-2 7cfac616281512b7f817028a7c9343ea2c3f3d8c409bbbb4b42af3f72901d0bd https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-wordexp_0.1-2_aarch64.deb
+PKG libandroid-wordexp-static 0.1-2 3e6eb1e2ca64b5d219e5db7fd47894e36507ae3b34d7e432fd8f0b49a42ae036 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-wordexp-static_0.1-2_aarch64.deb
+PKG libarrow-cpp 26.0.1-1 67b92f6cb1091aa7b05db17cfba22338036634dedbc0c5a290fc3107a4e7df05 https://tale92266-hash.github.io/nobiterminal-repo-7/./libarrow-cpp_26.0.1-1_aarch64.deb
+PKG python-pyarrow 26.0.1-1 7020d62fce75ffe18507dcb0bf8c3aa8776b8329fdd3c36f6549e3659ab2d875 https://tale92266-hash.github.io/nobiterminal-repo-7/./python-pyarrow_26.0.1-1_aarch64.deb
+PKG bzip2 1.0.8-9 886a2bf85e75e79bba07feb19bc52d2574175b863d2b143d6c99a55b0708cadb https://tale92266-hash.github.io/nobiterminal-repo/./bzip2_1.0.8-9_aarch64.deb
+PKG libbz2 1.0.8-9 033a24c6a2f9ac0f5b6803bdceb373e106b0ab7277352da7d06154a5e9e6d8f2 https://tale92266-hash.github.io/nobiterminal-repo/./libbz2_1.0.8-9_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libcrypt 0.2-7 2cd2bf12a304ab85b8641c616710f24bf9d61a6ceead10088b7ea76c330bcfc7 https://tale92266-hash.github.io/nobiterminal-repo/./libcrypt_0.2-7_aarch64.deb
+PKG libexpat 2.11.0-1 b29e84c7e0fea97c744e697d4900d5201deb62a0b029773471b29d19b51abf25 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat_2.11.0-1_aarch64.deb
+PKG libexpat-static 2.11.0-1 b3d7032158ad1d77a99e870f5367ee98968c8b502344ea818a852fbcb7e8d820 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat-static_2.11.0-1_aarch64.deb
+PKG libffi 3.8.3-1 51f8f553ba305a701ccc3e93fd20bb6043df97f61cf5b0ae7ac1fe2c776a12f0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi_3.8.3-1_aarch64.deb
+PKG libffi-static 3.8.3-1 375521a1b0fd0f89104f0657eba17e04df7d429a95bf690b479f631af40b384c https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi-static_3.8.3-1_aarch64.deb
+PKG iconv 1.19.1-1 4f42725a949067bf94ce11a81bf454b7d6328e0e926815f5b22a055fb40b523e https://tale92266-hash.github.io/nobiterminal-repo-8/./iconv_1.19.1-1_aarch64.deb
+PKG libiconv 1.19.1-1 ea07de5d56de2fa7f39e71ccaa4a6544259d17a8effdadc691965f1b0b91b05e https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv_1.19.1-1_aarch64.deb
+PKG libiconv-static 1.19.1-1 4ec6841283a329e2d01a35ebd6b3416fc693c90e2177c2d44d892f21d73f0dde https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv-static_1.19.1-1_aarch64.deb
+PKG liblz4 1.11.0-1 e15bc4aa9c49b0f56c62682f2f8aeab3fe24108278d71e1a1342373087d2232f https://tale92266-hash.github.io/nobiterminal-repo-8/./liblz4_1.11.0-1_aarch64.deb
+PKG lz4 1.11.0-1 2e083021857b96f529c94d6754080bea80fbf371c76c81d95ef8a51135bb22b2 https://tale92266-hash.github.io/nobiterminal-repo-8/./lz4_1.11.0-1_aarch64.deb
+PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
+PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
+PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG blas-openblas 0.3.34-1 f92708254bff3a8b8d2dd9e792b2bfe295120794cd342daa7e0c17e93198383a https://tale92266-hash.github.io/nobiterminal-repo-2/./blas-openblas_0.3.34-1_aarch64.deb
+PKG libopenblas 0.3.34-1 09dd798c0635662360110e1bf6577760a55c37993fbbf1f0fd403e3ba1076052 https://tale92266-hash.github.io/nobiterminal-repo-2/./libopenblas_0.3.34-1_aarch64.deb
+PKG libopenblas-static 0.3.34-1 b4552f4bbd99e39e3b2e549d526a4c2b6e5bef3357dea43bfd900c0c0d7134f0 https://tale92266-hash.github.io/nobiterminal-repo-2/./libopenblas-static_0.3.34-1_aarch64.deb
+PKG libprotobuf 2:36.2-2 59a7f8083200f1775aafa26daac4d32b44d3d13d2ec573e99686cae74312e85b https://tale92266-hash.github.io/nobiterminal-repo/./libprotobuf_2:36.2-2_aarch64.deb
+PKG protobuf 2:36.2-2 957c6fdd172e960de7197d94b438bb3b5fc4e77306eae4210b76a98860634a41 https://tale92266-hash.github.io/nobiterminal-repo/./protobuf_2:36.2-2_aarch64.deb
+PKG libre2 2026-12-08-1 2c8c8f11e2ad1ce4aae8117cc771d6923af88d95c7c86e9933ecdc35d9ff2917 https://tale92266-hash.github.io/nobiterminal-repo-13/./libre2_2026-12-08-1_aarch64.deb
+PKG libsnappy 1.3.1-1 5d1c3978e787b2b1ca958b134bcc59594ae1e5742775c0b25b100d85c4d5ff53 https://tale92266-hash.github.io/nobiterminal-repo-2/./libsnappy_1.3.1-1_aarch64.deb
+PKG libsqlite 3.55.0-1 1198d2f8061c2187a465c200a16b283c9093ccfba5ee79c7792e44a3610f7ea0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite_3.55.0-1_aarch64.deb
+PKG libsqlite-static 3.55.0-1 419d061e93758236649ee3844454c12d2f155617a268e6100f3f3bae6ea120a3 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-static_3.55.0-1_aarch64.deb
+PKG libsqlite-tcl 3.55.0-1 422f8edf8c4bd1bf24a67e1fb4166b82a163757b6d293c25cf44ae565f14f8d6 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-tcl_3.55.0-1_aarch64.deb
+PKG sqlite 3.55.0-1 7aa4a36d28aee22e7a53d21386de3f35368f2f07adc466f32d07bd5d2871510a https://tale92266-hash.github.io/nobiterminal-repo-13/./sqlite_3.55.0-1_aarch64.deb
+PKG libstemmer 3.2.1-1 5b829c906dbdd482e4da3fda0d51e1d5559514fe7c1f46d9ae63fa391e3db30e https://tale92266-hash.github.io/nobiterminal-repo-14/./libstemmer_3.2.1-1_aarch64.deb
+PKG libstemmer-static 3.2.1-1 9928260eeb39ecf22401c8eb675295f10767378fc9dea5d9828753b77471ba01 https://tale92266-hash.github.io/nobiterminal-repo-14/./libstemmer-static_3.2.1-1_aarch64.deb
+PKG stemwords 3.2.1-1 b6cf14839628be2ce3cce999e76038b2213bf28a2468c157f16c9e4d78cff872 https://tale92266-hash.github.io/nobiterminal-repo-14/./stemwords_3.2.1-1_aarch64.deb
+PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG onigmo 6.2.0-2 f38f9126fc8bd0e4495e857d531d39109a97e9f025cb955bed9166b211e17b57 https://tale92266-hash.github.io/nobiterminal-repo-4/./onigmo_6.2.0-2_aarch64.deb
+PKG onigmo-static 6.2.0-2 d6a9903816aacc8af42236c1a5b1ae8dba0070146a6e92e75f6735b31226d48c https://tale92266-hash.github.io/nobiterminal-repo-4/./onigmo-static_6.2.0-2_aarch64.deb
+PKG openssl 1:3.6.5-1 fe95e20e4c1fdcd70c5f2be80a14d3f099324f2a57694c32536d4da15b9c7037 https://tale92266-hash.github.io/nobiterminal-repo/./openssl_1:3.6.5-1_aarch64.deb
+PKG openssl-static 1:3.6.5-1 400cee31465efba5bde5d6e17043c6a668d20ce072408f9cc03349e889fa18c1 https://tale92266-hash.github.io/nobiterminal-repo/./openssl-static_1:3.6.5-1_aarch64.deb
+PKG openssl-tool 1:3.6.5-1 c5e34216ddb43fec8445d6d4d1060a9837c22f1a4bfb6580b8bc5e8b92bc697b https://tale92266-hash.github.io/nobiterminal-repo/./openssl-tool_1:3.6.5-1_aarch64.deb
+PKG python 3.14.10-3 e1e63b10107e055db6ef923ab062139f3fcde6b4a5b731e189ae122ed525d536 https://tale92266-hash.github.io/nobiterminal-repo-13/./python_3.14.10-3_aarch64.deb
+PKG python-ensurepip-wheels 3.14.10-3 76168345fe439678c637e7d112c61388aa8d5c3ba03bed8b57ad03ccb5bc70aa https://tale92266-hash.github.io/nobiterminal-repo-13/./python-ensurepip-wheels_3.14.10-3_all.deb
+PKG python-static 3.14.10-3 d78b47255d5687d8f63ba5fcd983e252ee2b3d33248eb771c0262d70f36ee2bc https://tale92266-hash.github.io/nobiterminal-repo-13/./python-static_3.14.10-3_aarch64.deb
+PKG python-numpy 2.5.5-1 db00128a185c1194fb87c480f91c2cdc8f0821b0cb2866bc374fce6879387cd4 https://tale92266-hash.github.io/nobiterminal-repo-10/./python-numpy_2.5.5-1_aarch64.deb
+PKG python-numpy-static 2.5.5-1 f12b4143b0f7e9ef0d211e22092b01b6e192a1008c69113419f734e5c1c8dff9 https://tale92266-hash.github.io/nobiterminal-repo-10/./python-numpy-static_2.5.5-1_aarch64.deb
+PKG rapidjson 1.1.0-8 d7ef834c5cc3788b3d873b41d03cee5081a212ed7d14add838b2565f7dbfcdd4 https://tale92266-hash.github.io/nobiterminal-repo-5/./rapidjson_1.1.0-8_all.deb
+PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
+PKG readline-static 8.3.6-1 91f45339fb9b4450292bb6aa7f7dbcd0863a2ba5703c687b8e757f4df047e174 https://tale92266-hash.github.io/nobiterminal-repo/./readline-static_8.3.6-1_aarch64.deb
+PKG simdjson 5.4.1-1 7fe70b40e7f2c4bb4d4a174377fc39b9d3a8b8a01208b4fa29993eb15007b3f5 https://tale92266-hash.github.io/nobiterminal-repo-14/./simdjson_5.4.1-1_aarch64.deb
+PKG tcl 9.1.0-1 9ddc4dc629c8e931c04691b3799d8cf17e84e3428bc838cb10a73ac8ff51fbaf https://tale92266-hash.github.io/nobiterminal-repo-13/./tcl_9.1.0-1_aarch64.deb
+PKG thrift 0.25.0-1 8e90b2764be31f33c226586c241636121cf3f31a43948b0641a3c85eabce92b1 https://tale92266-hash.github.io/nobiterminal-repo-4/./thrift_0.25.0-1_aarch64.deb
+PKG utf8proc 2.12.0-1 12069639b4eb580b7dd010253f31f7088658fc2217b4c4c5e60b76e64f171521 https://tale92266-hash.github.io/nobiterminal-repo/./utf8proc_2.12.0-1_aarch64.deb
+PKG utf8proc-static 2.12.0-1 4c0e8e8acaeb55cc6d8f3a157fbc6ed3f892eaa4df893b9dec42b47699e3154c https://tale92266-hash.github.io/nobiterminal-repo/./utf8proc-static_2.12.0-1_aarch64.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+PKG pzstd 1.6.0-1 59f542c8e2cab53ee9ff55da42a7bea7a45e371c0248e6023a82b0e77c1f100c https://tale92266-hash.github.io/nobiterminal-repo-12/./pzstd_1.6.0-1_aarch64.deb
+PKG zstd 1.6.0-1 2d32d7e389f4aa647c55ffade87446f1595c5be9857e3fc1c03ef016ad84d359 https://tale92266-hash.github.io/nobiterminal-repo-12/./zstd_1.6.0-1_aarch64.deb
+MARKER abseil-cpp 20260817.0-2
+MARKER apache-orc 2.3.1-3
+MARKER blas-openblas 0.3.34-1
+MARKER boost 1:1.92.0-1
+MARKER boost-headers 1:1.92.0-1
+MARKER boost-static 1:1.92.0-1
+MARKER bzip2 1.0.8-9
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER gdbm 1.26-2
+MARKER gdbm-static 1.26-2
+MARKER iconv 1.19.1-1
+MARKER libandroid-execinfo 0.1-4
+MARKER libandroid-execinfo-static 0.1-4
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libandroid-wordexp 0.1-2
+MARKER libandroid-wordexp-static 0.1-2
+MARKER libarrow-cpp 26.0.1-1
+MARKER libbz2 1.0.8-9
+MARKER libc++ 30-1
+MARKER libcrypt 0.2-7
+MARKER libexpat 2.11.0-1
+MARKER libexpat-static 2.11.0-1
+MARKER libffi 3.8.3-1
+MARKER libffi-static 3.8.3-1
+MARKER libiconv 1.19.1-1
+MARKER libiconv-static 1.19.1-1
+MARKER liblz4 1.11.0-1
+MARKER liblzma 5.8.5-1
+MARKER liblzma-static 5.8.5-1
+MARKER libopenblas 0.3.34-1
+MARKER libopenblas-static 0.3.34-1
+MARKER libprotobuf 2:36.2-2
+MARKER libre2 2026-12-08-1
+MARKER libsnappy 1.3.1-1
+MARKER libsqlite 3.55.0-1
+MARKER libsqlite-static 3.55.0-1
+MARKER libsqlite-tcl 3.55.0-1
+MARKER libstemmer 3.2.1-1
+MARKER libstemmer-static 3.2.1-1
+MARKER lz4 1.11.0-1
+MARKER ncurses 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
+MARKER onigmo 6.2.0-2
+MARKER onigmo-static 6.2.0-2
+MARKER openssl 1:3.6.5-1
+MARKER openssl-static 1:3.6.5-1
+MARKER openssl-tool 1:3.6.5-1
+MARKER protobuf 2:36.2-2
+MARKER python 3.14.10-3
+MARKER python-ensurepip-wheels 3.14.10-3
+MARKER python-numpy 2.5.5-1
+MARKER python-numpy-static 2.5.5-1
+MARKER python-pyarrow 26.0.1-1
+MARKER python-static 3.14.10-3
+MARKER pzstd 1.6.0-1
+MARKER rapidjson 1.1.0-8
+MARKER readline 8.3.6-1
+MARKER readline-static 8.3.6-1
+MARKER simdjson 5.4.1-1
+MARKER sqlite 3.55.0-1
+MARKER stemwords 3.2.1-1
+MARKER tcl 9.1.0-1
+MARKER thrift 0.25.0-1
+MARKER utf8proc 2.12.0-1
+MARKER utf8proc-static 2.12.0-1
+MARKER xz-utils 5.8.5-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
+MARKER zstd 1.6.0-1

@@ -1,0 +1,10 @@
+# ready-wave seed l20-exiftool targets=exiftool
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-utimes 0.4-1 0bae13972979a1b9e53bc2d8292ff280bc217e6c2825869b02128490ac17fb61 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-utimes_0.4-1_aarch64.deb
+PKG libandroid-utimes-static 0.4-1 9fb45a6f0a877092ab146ef2ebb8a58dd47be0c2365ffb5189889f9a7d53d420 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-utimes-static_0.4-1_aarch64.deb
+PKG perl 5.44.0-1 b7a9b29acc1034f2a2dc413a6d89888216ab757fb814cb4c0445b3ed41ab7fcb https://tale92266-hash.github.io/nobiterminal-repo/./perl_5.44.0-1_aarch64.deb
+MARKER libandroid-utimes 0.4-1
+MARKER libandroid-utimes-static 0.4-1
+MARKER perl 5.44.0-1

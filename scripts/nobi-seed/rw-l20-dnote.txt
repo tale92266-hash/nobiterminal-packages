@@ -1,0 +1,4 @@
+# ready-wave seed l20-dnote targets=dnote
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
