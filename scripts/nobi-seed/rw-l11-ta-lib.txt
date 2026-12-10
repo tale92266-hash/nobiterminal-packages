@@ -1,0 +1,4 @@
+# ready-wave seed l11-ta-lib targets=ta-lib
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
