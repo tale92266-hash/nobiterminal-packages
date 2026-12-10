@@ -1,0 +1,4 @@
+# ready-wave seed f2-dotnet-host targets=dotnet-host
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

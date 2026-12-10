@@ -1,0 +1,8 @@
+# ready-wave seed f2-libre2 targets=libre2
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG abseil-cpp 20260817.0-2 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93 https://tale92266-hash.github.io/nobiterminal-repo-13/./abseil-cpp_20260817.0-2_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+MARKER abseil-cpp 20260817.0-2
+MARKER libc++ 30-1

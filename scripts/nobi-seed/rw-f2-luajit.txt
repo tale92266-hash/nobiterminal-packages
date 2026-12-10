@@ -1,0 +1,4 @@
+# ready-wave seed f2-luajit targets=luajit
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
