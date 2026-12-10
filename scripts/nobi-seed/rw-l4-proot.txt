@@ -1,0 +1,12 @@
+# ready-wave seed l4-proot targets=proot
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-shmem 0.7-1 a4aab588f77488d98c15436b2038b4324f9d5baace1499e262e4e62d196b6dae https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-shmem_0.7-1_aarch64.deb
+PKG libandroid-shmem-static 0.7-1 2f73ced757cae30b7422b4047310ee36477210a43d0a1f1b1d071e5827e67ddb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-shmem-static_0.7-1_aarch64.deb
+PKG libtalloc 2.5.0-1 dab6f0e8e5bbe81b833fa67674fdd1bc81768d6cfc7b267ed72b19003ae9c6c7 https://tale92266-hash.github.io/nobiterminal-repo-4/./libtalloc_2.5.0-1_aarch64.deb
+PKG libtalloc-static 2.5.0-1 5f48b7ccde146f79c26bdc5707581263c3904e6acd6777a0a1d92f0aadbb9a7a https://tale92266-hash.github.io/nobiterminal-repo-4/./libtalloc-static_2.5.0-1_aarch64.deb
+MARKER libandroid-shmem 0.7-1
+MARKER libandroid-shmem-static 0.7-1
+MARKER libtalloc 2.5.0-1
+MARKER libtalloc-static 2.5.0-1

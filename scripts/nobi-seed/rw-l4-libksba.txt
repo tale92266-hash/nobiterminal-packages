@@ -1,0 +1,4 @@
+# ready-wave seed l4-libksba targets=libksba
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
