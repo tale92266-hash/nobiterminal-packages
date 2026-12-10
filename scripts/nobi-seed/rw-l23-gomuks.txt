@@ -1,0 +1,8 @@
+# ready-wave seed l23-gomuks targets=gomuks
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libolm 3.2.16-3 c279079727475e132a486c5ec4558bfd03c4aa08e17b8755fd6e09ccbe149cb7 https://tale92266-hash.github.io/nobiterminal-repo-4/./libolm_3.2.16-3_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+MARKER libolm 3.2.16-3
+MARKER resolv-conf 1.3-2
