@@ -1,0 +1,4 @@
+# ready-wave seed s-geth targets=geth
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

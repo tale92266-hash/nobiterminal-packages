@@ -2,7 +2,7 @@ TERMUX_PKG_HOMEPAGE=https://emscripten.org
 TERMUX_PKG_DESCRIPTION="Emscripten: An LLVM-to-WebAssembly Compiler"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="7.0.1"
+TERMUX_PKG_VERSION="7.0.4"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL=git+https://github.com/emscripten-core/emscripten
 TERMUX_PKG_GIT_BRANCH="${TERMUX_PKG_VERSION}"
@@ -74,13 +74,13 @@ opt/emscripten/LICENSE
 
 # https://github.com/emscripten-core/emscripten/issues/11362
 # can switch to stable LLVM to save space once above is fixed
-_LLVM_COMMIT=d361f7b3f5946f69f9e9e54fb28feac5da45d7d0
-_LLVM_TGZ_SHA256=f9f3f349913aee3df17e8a1d34224db679e560a18266dbcffc4dd9402e01557a
+_LLVM_COMMIT=79063a6c194881d4d13e04e57e91d4d2e7bc431c
+_LLVM_TGZ_SHA256=b87a4dbc5931f5c88d67f81d6a212bcf1f14067d59725a0ccb248acd2bdf8795
 
 # https://github.com/emscripten-core/emscripten/issues/12252
 # upstream says better bundle the right binaryen revision for now
-_BINARYEN_COMMIT=e7a4b90f3c638d57dc5a9bf5b49a9a0342278af4
-_BINARYEN_TGZ_SHA256=98705ca9218e620cd1bb6fcd838ada2eb6b37db4864cc7991b4e8ac8cc5528fc
+_BINARYEN_COMMIT=f087ec2fe3a06257875c10aacdca9ee449d1d926
+_BINARYEN_TGZ_SHA256=efe98a804e89aa25ba2d346269dd77f9fdd5aab2a6f7dd140a3e749cd7562cae
 
 # https://github.com/emscripten-core/emsdk/blob/main/emsdk.py
 # https://chromium.googlesource.com/emscripten-releases/+/refs/heads/main/src/build.py

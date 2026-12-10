@@ -1,0 +1,4 @@
+# ready-wave seed s-wasmer targets=wasmer
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
