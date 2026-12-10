@@ -1,0 +1,4 @@
+# ready-wave seed l8-b3sum targets=b3sum
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

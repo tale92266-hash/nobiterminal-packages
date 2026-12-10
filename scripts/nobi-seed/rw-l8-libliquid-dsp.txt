@@ -1,0 +1,8 @@
+# ready-wave seed l8-libliquid-dsp targets=libliquid-dsp
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG fftw 3.3.11-1 3ae7bec98717b7d6c9dd36e9ae5ff42faf90a25313fade7504dce4bbb38eac06 https://tale92266-hash.github.io/nobiterminal-repo/./fftw_3.3.11-1_aarch64.deb
+PKG fftw-static 3.3.11-1 81e28d0102b5704a5e427479603929191cc7be64ad139133d59129315284a0c0 https://tale92266-hash.github.io/nobiterminal-repo/./fftw-static_3.3.11-1_aarch64.deb
+MARKER fftw 3.3.11-1
+MARKER fftw-static 3.3.11-1
