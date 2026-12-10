@@ -1,0 +1,4 @@
+# ready-wave seed m8-sing-box targets=sing-box
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
