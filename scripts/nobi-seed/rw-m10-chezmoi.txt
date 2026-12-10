@@ -1,0 +1,4 @@
+# ready-wave seed m10-chezmoi targets=chezmoi
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
