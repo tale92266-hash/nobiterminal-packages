@@ -1,0 +1,4 @@
+# ready-wave seed s-grafana targets=grafana
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
