@@ -1,0 +1,10 @@
+# ready-wave seed l2-jpegoptim targets=jpegoptim
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libjpeg-turbo 3.2.1-1 786e13db45818769580eb492dfa3febc51dee1f0706b446224453d22619aa135 https://tale92266-hash.github.io/nobiterminal-repo-5/./libjpeg-turbo_3.2.1-1_aarch64.deb
+PKG libjpeg-turbo-progs 3.2.1-1 265fb45e4527bcd0b120e545c1517c75fba17f85e2e0cbaa418c54a65ae72d84 https://tale92266-hash.github.io/nobiterminal-repo-4/./libjpeg-turbo-progs_3.2.1-1_aarch64.deb
+PKG libjpeg-turbo-static 3.2.1-1 f3ec1e3e72cac66a0274fd06efd2f2ebe1785706d00be11dd8f1fe10d5a45299 https://tale92266-hash.github.io/nobiterminal-repo-5/./libjpeg-turbo-static_3.2.1-1_aarch64.deb
+MARKER libjpeg-turbo 3.2.1-1
+MARKER libjpeg-turbo-progs 3.2.1-1
+MARKER libjpeg-turbo-static 3.2.1-1

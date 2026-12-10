@@ -1,0 +1,8 @@
+# ready-wave seed l2-minisign targets=minisign
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libsodium 1.0.22-2 ec6ac60e69a4a36fa898565fb1c65b7b1df21d7d79526680e616d5167f0cc766 https://tale92266-hash.github.io/nobiterminal-repo/./libsodium_1.0.22-2_aarch64.deb
+PKG libsodium-static 1.0.22-2 0b40e9ccc736b9ab0c867344bd5c1964d58045c9e23b3e9a8ec2678819928e1b https://tale92266-hash.github.io/nobiterminal-repo/./libsodium-static_1.0.22-2_aarch64.deb
+MARKER libsodium 1.0.22-2
+MARKER libsodium-static 1.0.22-2
