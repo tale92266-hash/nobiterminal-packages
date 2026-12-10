@@ -1,0 +1,42 @@
+# ready-wave seed l16-android-tools targets=android-tools
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG abseil-cpp 20260817.0-2 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93 https://tale92266-hash.github.io/nobiterminal-repo-13/./abseil-cpp_20260817.0-2_aarch64.deb
+PKG brotli 1.2.1-1 db37986703511be40ce60036f389157c198dd14d66fe97256bc05b665c64c7aa https://tale92266-hash.github.io/nobiterminal-repo/./brotli_1.2.1-1_aarch64.deb
+PKG fmt 1:12.2.1-1 05594d20b7af753214627b6195e5516bb6537270fe033028413e765cd89c4b74 https://tale92266-hash.github.io/nobiterminal-repo-10/./fmt_1:12.2.1-1_aarch64.deb
+PKG googletest 1.18.0-1 24e29fede13c90ef0eccd6957ae43044fe12ae686adffb41038356d93249aea7 https://tale92266-hash.github.io/nobiterminal-repo/./googletest_1.18.0-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG liblz4 1.11.0-1 e15bc4aa9c49b0f56c62682f2f8aeab3fe24108278d71e1a1342373087d2232f https://tale92266-hash.github.io/nobiterminal-repo-8/./liblz4_1.11.0-1_aarch64.deb
+PKG lz4 1.11.0-1 2e083021857b96f529c94d6754080bea80fbf371c76c81d95ef8a51135bb22b2 https://tale92266-hash.github.io/nobiterminal-repo-8/./lz4_1.11.0-1_aarch64.deb
+PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
+PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
+PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG libprotobuf 2:36.2-2 59a7f8083200f1775aafa26daac4d32b44d3d13d2ec573e99686cae74312e85b https://tale92266-hash.github.io/nobiterminal-repo/./libprotobuf_2:36.2-2_aarch64.deb
+PKG protobuf 2:36.2-2 957c6fdd172e960de7197d94b438bb3b5fc4e77306eae4210b76a98860634a41 https://tale92266-hash.github.io/nobiterminal-repo/./protobuf_2:36.2-2_aarch64.deb
+PKG pcre2 10.49-1 231631e2491e4fe340f23408bda3d16755d3e2078027696ca96fc27f9b691601 https://tale92266-hash.github.io/nobiterminal-repo/./pcre2_10.49-1_aarch64.deb
+PKG pcre2-static 10.49-1 73210ef8fe3e6ab20f1fbf49eb8306c66bae933a2a0c1100125b416b7b59568f https://tale92266-hash.github.io/nobiterminal-repo/./pcre2-static_10.49-1_aarch64.deb
+PKG pcre2grep 10.49-1 5200c34ce3b01ef60a8f82f917fe1e91522b0eeac653096f435fd28ee8e801fa https://tale92266-hash.github.io/nobiterminal-repo/./pcre2grep_10.49-1_aarch64.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+PKG pzstd 1.6.0-1 59f542c8e2cab53ee9ff55da42a7bea7a45e371c0248e6023a82b0e77c1f100c https://tale92266-hash.github.io/nobiterminal-repo-12/./pzstd_1.6.0-1_aarch64.deb
+PKG zstd 1.6.0-1 2d32d7e389f4aa647c55ffade87446f1595c5be9857e3fc1c03ef016ad84d359 https://tale92266-hash.github.io/nobiterminal-repo-12/./zstd_1.6.0-1_aarch64.deb
+MARKER abseil-cpp 20260817.0-2
+MARKER brotli 1.2.1-1
+MARKER fmt 1:12.2.1-1
+MARKER googletest 1.18.0-1
+MARKER libc++ 30-1
+MARKER liblz4 1.11.0-1
+MARKER liblzma 5.8.5-1
+MARKER liblzma-static 5.8.5-1
+MARKER libprotobuf 2:36.2-2
+MARKER lz4 1.11.0-1
+MARKER pcre2 10.49-1
+MARKER pcre2-static 10.49-1
+MARKER pcre2grep 10.49-1
+MARKER protobuf 2:36.2-2
+MARKER pzstd 1.6.0-1
+MARKER xz-utils 5.8.5-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
+MARKER zstd 1.6.0-1
