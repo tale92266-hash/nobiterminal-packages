@@ -1,0 +1,12 @@
+# ready-wave seed l13-shaderc targets=shaderc
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG glslang 16.7.0-1 e2b6e3cdef33963d25205fc3747fceb9d17ce29cf2dfcd107232cc4fa073af11 https://tale92266-hash.github.io/nobiterminal-repo-13/./glslang_16.7.0-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG spirv-headers 1.4.363.0-1 7784afd899a2a2361303f87e2b61eabc85748efa08f4cda92919773b968b9166 https://tale92266-hash.github.io/nobiterminal-repo-6/./spirv-headers_1.4.363.0-1_all.deb
+PKG spirv-tools 1.4.363.0-1 55b0694106024cb33be850a6d777e6bba8c3e75495692e01b5f54ad708d24e19 https://tale92266-hash.github.io/nobiterminal-repo-6/./spirv-tools_1.4.363.0-1_aarch64.deb
+MARKER glslang 16.7.0-1
+MARKER libc++ 30-1
+MARKER spirv-headers 1.4.363.0-1
+MARKER spirv-tools 1.4.363.0-1
