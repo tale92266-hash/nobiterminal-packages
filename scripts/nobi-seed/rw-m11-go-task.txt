@@ -1,0 +1,4 @@
+# ready-wave seed m11-go-task targets=go-task
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
