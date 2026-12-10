@@ -1,0 +1,4 @@
+# ready-wave seed l9-zoxide targets=zoxide
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
