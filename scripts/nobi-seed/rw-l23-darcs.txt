@@ -1,0 +1,48 @@
+# ready-wave seed l23-darcs targets=darcs
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG aosp-libs 9.0.0-r76-5 91c34806555fbb104d21138086d4ed02a19c055ec9d5b20ed3c2378240765050 https://tale92266-hash.github.io/nobiterminal-repo/./aosp-libs_9.0.0-r76-5_aarch64.deb
+PKG aosp-utils 9.0.0-r76-5 4a61b0d4d4a2e5bc34573784a6e9a76eaa0367880a872e32bdfa71e8d970c620 https://tale92266-hash.github.io/nobiterminal-repo/./aosp-utils_9.0.0-r76-5_aarch64.deb
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG libandroid-utimes 0.4-1 0bae13972979a1b9e53bc2d8292ff280bc217e6c2825869b02128490ac17fb61 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-utimes_0.4-1_aarch64.deb
+PKG libandroid-utimes-static 0.4-1 9fb45a6f0a877092ab146ef2ebb8a58dd47be0c2365ffb5189889f9a7d53d420 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-utimes-static_0.4-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libffi 3.8.3-1 51f8f553ba305a701ccc3e93fd20bb6043df97f61cf5b0ae7ac1fe2c776a12f0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi_3.8.3-1_aarch64.deb
+PKG libffi-static 3.8.3-1 375521a1b0fd0f89104f0657eba17e04df7d429a95bf690b479f631af40b384c https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi-static_3.8.3-1_aarch64.deb
+PKG libgmp 6.3.0-3 9c3ee9658e42b3aa58d0914dbd13edd81df5484b958d79b1511c8e6074eb7cd3 https://tale92266-hash.github.io/nobiterminal-repo/./libgmp_6.3.0-3_aarch64.deb
+PKG libgmp-static 6.3.0-3 fdbaaa5d1410150e596eeed335527c3a12539858c8acf7267fb7d3ee80cec985 https://tale92266-hash.github.io/nobiterminal-repo/./libgmp-static_6.3.0-3_aarch64.deb
+PKG iconv 1.19.1-1 4f42725a949067bf94ce11a81bf454b7d6328e0e926815f5b22a055fb40b523e https://tale92266-hash.github.io/nobiterminal-repo-8/./iconv_1.19.1-1_aarch64.deb
+PKG libiconv 1.19.1-1 ea07de5d56de2fa7f39e71ccaa4a6544259d17a8effdadc691965f1b0b91b05e https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv_1.19.1-1_aarch64.deb
+PKG libiconv-static 1.19.1-1 4ec6841283a329e2d01a35ebd6b3416fc693c90e2177c2d44d892f21d73f0dde https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv-static_1.19.1-1_aarch64.deb
+PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+MARKER aosp-libs 9.0.0-r76-5
+MARKER aosp-utils 9.0.0-r76-5
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER iconv 1.19.1-1
+MARKER libandroid-utimes 0.4-1
+MARKER libandroid-utimes-static 0.4-1
+MARKER libc++ 30-1
+MARKER libffi 3.8.3-1
+MARKER libffi-static 3.8.3-1
+MARKER libgmp 6.3.0-3
+MARKER libgmp-static 6.3.0-3
+MARKER libiconv 1.19.1-1
+MARKER libiconv-static 1.19.1-1
+MARKER ncurses 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
+MARKER resolv-conf 1.3-2
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1

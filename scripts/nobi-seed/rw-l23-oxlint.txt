@@ -1,0 +1,4 @@
+# ready-wave seed l23-oxlint targets=oxlint
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
