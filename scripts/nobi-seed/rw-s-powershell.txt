@@ -1,0 +1,94 @@
+# ready-wave seed s-powershell targets=powershell
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd07124efbc7e781f2b67 https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates_1:2026.12.03-1_all.deb
+PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
+PKG dotnet-host 11.0-1 dff08807ed8067227724464055f276cc2d7bea11d12f9946ecf60ec19dc58ad4 https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-host_11.0-1_aarch64.deb
+PKG aspnetcore-runtime-11.0 11.0.0-2 19fc77f1b7feba76ed96aea07ac9f887ac122872220014993051604b2eff44e0 https://tale92266-hash.github.io/nobiterminal-repo-14/./aspnetcore-runtime-11.0_11.0.0-2_aarch64.deb
+PKG aspnetcore-runtime-dbg-11.0 11.0.0-2 75796e1d5d2736eaaf5fea8ee933df2cd5f87b7cdeecf5e71ef3c28ec9ccf0dd https://tale92266-hash.github.io/nobiterminal-repo-14/./aspnetcore-runtime-dbg-11.0_11.0.0-2_aarch64.deb
+PKG aspnetcore-targeting-pack-11.0 11.0.0-2 6b4cd3459179359bb8f66743c4bf3ec7740b4e41ca1c313b56401e9d18e3b5f4 https://tale92266-hash.github.io/nobiterminal-repo-14/./aspnetcore-targeting-pack-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-apphost-pack-11.0 11.0.0-2 e8490a6fa92cd441a73a7ead9c5c53ec09be51e9fa3a2a213e7bf9196749c26c https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-apphost-pack-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-host-11.0 11.0.0-2 d6b23d51aa3ca75691c67ed64f065eb853b8525467445d24423a7568298848ad https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-host-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-hostfxr-11.0 11.0.0-2 57205c638d9ee6176fd17c05eaadd7ec52a842b058f1208225552f1ba4f04b7c https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-hostfxr-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-runtime-11.0 11.0.0-2 434ac076564625b7667c04a57d0b758333b6aa5ccc02fd7bd7ce327d8e08ee2b https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-runtime-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-runtime-dbg-11.0 11.0.0-2 eef63fd678b7406daa71cc0c0fc2ad9124687eb3d2682135eb0e0026feb9cd44 https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-runtime-dbg-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-sdk-11.0 11.0.0-2 81b8e33149084190a62b5b85815357a2d5c266bc6f4cf87a9f21295f1293c795 https://github.com/tale92266-hash/nobiterminal-repo/releases/download/bigfiles-v39/dotnet-sdk-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-sdk-dbg-11.0 11.0.0-2 d9fcd6c6af6f275bbbb37fcae3d1cf0fb3435845a5f3b499cdcf70a14d02b091 https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-sdk-dbg-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-targeting-pack-11.0 11.0.0-2 52d1d6dd0f950b51dce7067b81a36b22574f5822f5f9818dc4c763ccefc6974a https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-targeting-pack-11.0_11.0.0-2_aarch64.deb
+PKG dotnet-templates-11.0 11.0.0-2 e159c964c62de9c8e14376c19158268ead219e8d63e8f03d60c9222ca96f97b3 https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet-templates-11.0_11.0.0-2_aarch64.deb
+PKG dotnet11.0 11.0.0-2 f986bbdb95a9a7392a7834f37eb0e928fd6efc963f71c29610c59eace8983002 https://tale92266-hash.github.io/nobiterminal-repo-14/./dotnet11.0_11.0.0-2_aarch64.deb
+PKG googletest 1.18.0-1 24e29fede13c90ef0eccd6957ae43044fe12ae686adffb41038356d93249aea7 https://tale92266-hash.github.io/nobiterminal-repo/./googletest_1.18.0-1_aarch64.deb
+PKG krb5 1.22.2-1 bb44b4b610b9398176ddee3a7609b6c672e61ec1a85bdc08e5f6277ca40072de https://tale92266-hash.github.io/nobiterminal-repo/./krb5_1.22.2-1_aarch64.deb
+PKG libandroid-glob 0.6-4 3d3bd53558687c6d3bad9bf5d6d24b1e2b798a8e2cd6ac3f5ef4ecf3a34676b2 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-glob_0.6-4_aarch64.deb
+PKG libandroid-glob-static 0.6-4 f49231db7dbd11df238ad0f1be9c9c4320631f7387430700b8e0a9e067436d46 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-glob-static_0.6-4_aarch64.deb
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG db 18.1.40-7 4d64f54bee22f2844c7a836d022c9d92439670be826c83b1ad9251a8a7aa7fd0 https://tale92266-hash.github.io/nobiterminal-repo/./db_18.1.40-7_aarch64.deb
+PKG libdb 18.1.40-7 1d2b220ddf7b7786d9ed66618cfc2fa9a1423d2fbff40a752154887bb2bf3352 https://tale92266-hash.github.io/nobiterminal-repo/./libdb_18.1.40-7_aarch64.deb
+PKG libdb-static 18.1.40-7 c92f46d685d88435d555479905075dcba005c5283cfc112607547adcfed2891b https://tale92266-hash.github.io/nobiterminal-repo/./libdb-static_18.1.40-7_aarch64.deb
+PKG icu-devtools 79.1-1 44bc64ae5a389044d06dcc0c5614e1c7baa2ef100665f722282a81067d450586 https://tale92266-hash.github.io/nobiterminal-repo-8/./icu-devtools_79.1-1_aarch64.deb
+PKG libicu 79.1-1 7a8a3210b25e343bf3a846b95c277fa853899df84bcda26baefcd91e3c81389f https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu_79.1-1_aarch64.deb
+PKG libicu-static 79.1-1 5929242103c11a778e5cbbacf3f574bff74c1544fa67ef0ba2775e7105570160 https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu-static_79.1-1_aarch64.deb
+PKG libpsl-native 700.0.1-1 d5b4778cb7c757aef028bfba5b9fcbcda29a376f2b163304766ddd83822d86c9 https://tale92266-hash.github.io/nobiterminal-repo-12/./libpsl-native_700.0.1-1_aarch64.deb
+PKG psl-native-test 700.0.1-1 260850784e361ec1f78480e9fd370bd7b659d9a7e261a9e634d01dfaf4921e45 https://tale92266-hash.github.io/nobiterminal-repo-12/./psl-native-test_700.0.1-1_aarch64.deb
+PKG libresolv-wrapper 1.1.8-1 08c93459341c442057ebefb83ee08e9fbf592fb18e38f73cee4d22a7094fb974 https://tale92266-hash.github.io/nobiterminal-repo/./libresolv-wrapper_1.1.8-1_aarch64.deb
+PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG openssl 1:3.6.5-1 fe95e20e4c1fdcd70c5f2be80a14d3f099324f2a57694c32536d4da15b9c7037 https://tale92266-hash.github.io/nobiterminal-repo/./openssl_1:3.6.5-1_aarch64.deb
+PKG openssl-static 1:3.6.5-1 400cee31465efba5bde5d6e17043c6a668d20ce072408f9cc03349e889fa18c1 https://tale92266-hash.github.io/nobiterminal-repo/./openssl-static_1:3.6.5-1_aarch64.deb
+PKG openssl-tool 1:3.6.5-1 c5e34216ddb43fec8445d6d4d1060a9837c22f1a4bfb6580b8bc5e8b92bc697b https://tale92266-hash.github.io/nobiterminal-repo/./openssl-tool_1:3.6.5-1_aarch64.deb
+PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
+PKG readline-static 8.3.6-1 91f45339fb9b4450292bb6aa7f7dbcd0863a2ba5703c687b8e757f4df047e174 https://tale92266-hash.github.io/nobiterminal-repo/./readline-static_8.3.6-1_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+MARKER aspnetcore-runtime-11.0 11.0.0-2
+MARKER aspnetcore-runtime-dbg-11.0 11.0.0-2
+MARKER aspnetcore-targeting-pack-11.0 11.0.0-2
+MARKER ca-certificates 1:2026.12.03-1
+MARKER ca-certificates-java 1:2026.12.03-1
+MARKER db 18.1.40-7
+MARKER dotnet-apphost-pack-11.0 11.0.0-2
+MARKER dotnet-host 11.0-1
+MARKER dotnet-host-11.0 11.0.0-2
+MARKER dotnet-hostfxr-11.0 11.0.0-2
+MARKER dotnet-runtime-11.0 11.0.0-2
+MARKER dotnet-runtime-dbg-11.0 11.0.0-2
+MARKER dotnet-sdk-11.0 11.0.0-2
+MARKER dotnet-sdk-dbg-11.0 11.0.0-2
+MARKER dotnet-targeting-pack-11.0 11.0.0-2
+MARKER dotnet-templates-11.0 11.0.0-2
+MARKER dotnet11.0 11.0.0-2
+MARKER googletest 1.18.0-1
+MARKER icu-devtools 79.1-1
+MARKER krb5 1.22.2-1
+MARKER libandroid-glob 0.6-4
+MARKER libandroid-glob-static 0.6-4
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libc++ 30-1
+MARKER libdb 18.1.40-7
+MARKER libdb-static 18.1.40-7
+MARKER libicu 79.1-1
+MARKER libicu-static 79.1-1
+MARKER libpsl-native 700.0.1-1
+MARKER libresolv-wrapper 1.1.8-1
+MARKER ncurses 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
+MARKER openssl 1:3.6.5-1
+MARKER openssl-static 1:3.6.5-1
+MARKER openssl-tool 1:3.6.5-1
+MARKER psl-native-test 700.0.1-1
+MARKER readline 8.3.6-1
+MARKER readline-static 8.3.6-1
+MARKER resolv-conf 1.3-2
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
