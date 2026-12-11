@@ -1,0 +1,36 @@
+# ready-wave seed r2-dbus targets=dbus
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG libexpat 2.11.0-1 b29e84c7e0fea97c744e697d4900d5201deb62a0b029773471b29d19b51abf25 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat_2.11.0-1_aarch64.deb
+PKG libexpat-static 2.11.0-1 b3d7032158ad1d77a99e870f5367ee98968c8b502344ea818a852fbcb7e8d820 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat-static_2.11.0-1_aarch64.deb
+PKG libx11 1.8.14-1 cb353633e87176727d2bf8cd8eb33807eeb5dd551042171c5ce36e6a2b35b96c https://tale92266-hash.github.io/nobiterminal-repo/./libx11_1.8.14-1_aarch64.deb
+PKG libx11-static 1.8.14-1 c0ac0feaa297036a2884171c6698c84e40adbfc782459b585be289c139f3ccde https://tale92266-hash.github.io/nobiterminal-repo/./libx11-static_1.8.14-1_aarch64.deb
+PKG libxau 1.0.12-3 857a24475a32850fedd62d4759bb7d69fdd7c28e72d48ec98fe3f2be90b856a3 https://tale92266-hash.github.io/nobiterminal-repo/./libxau_1.0.12-3_aarch64.deb
+PKG libxcb 1.17.0-2 e5c87ff6af7ace35f3070814f418ea994fedafcedb56c3b7af1c14e33e97901f https://tale92266-hash.github.io/nobiterminal-repo/./libxcb_1.17.0-2_aarch64.deb
+PKG libxcb-static 1.17.0-2 373c630bc448b09457db17685e3e96ae8a9e2c78ddc2dc4aee31ffd466d76057 https://tale92266-hash.github.io/nobiterminal-repo/./libxcb-static_1.17.0-2_aarch64.deb
+PKG libxdmcp 1.1.5-3 8143e5102e7d4f1f2e608193355f364d3023f55f576617a8290a832a9d55e913 https://tale92266-hash.github.io/nobiterminal-repo/./libxdmcp_1.1.5-3_aarch64.deb
+PKG libxdmcp-static 1.1.5-3 c411a54a53795d9579207ed8ab6ea7b97153de4faa93e5e63b3c42ba7e3c87b3 https://tale92266-hash.github.io/nobiterminal-repo/./libxdmcp-static_1.1.5-3_aarch64.deb
+PKG python-xcbgen 1.17.0-4 737ad2d6ff94fa3c3012ed1e7c9b3b4dde246d2a73505301ff80b452ba6c551e https://tale92266-hash.github.io/nobiterminal-repo-6/./python-xcbgen_1.17.0-4_all.deb
+PKG xcb-proto 1.17.0-4 49f2af6a0b3bf0c70b74758fa34051b3a475ba8f798d82225f6477d25de57ea8 https://tale92266-hash.github.io/nobiterminal-repo-6/./xcb-proto_1.17.0-4_all.deb
+PKG xorg-util-macros 1.20.2-1 7a61e53a591c4cf5769befc349cd21ee8e0673cd7c13a03661f3bf8754d53682 https://tale92266-hash.github.io/nobiterminal-repo/./xorg-util-macros_1.20.2-1_all.deb
+PKG xorgproto 2026.1-1 279cf974797374360316e2150b1cf63aeb8c9d15909d919397317984a5d51a33 https://tale92266-hash.github.io/nobiterminal-repo/./xorgproto_2026.1-1_all.deb
+PKG xtrans 1.6.0-1 f42b6617a92022d6bbdbd60e9c097daa0a5e1eb61001d01eeae781ffd512975a https://tale92266-hash.github.io/nobiterminal-repo-6/./xtrans_1.6.0-1_all.deb
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libexpat 2.11.0-1
+MARKER libexpat-static 2.11.0-1
+MARKER libx11 1.8.14-1
+MARKER libx11-static 1.8.14-1
+MARKER libxau 1.0.12-3
+MARKER libxcb 1.17.0-2
+MARKER libxcb-static 1.17.0-2
+MARKER libxdmcp 1.1.5-3
+MARKER libxdmcp-static 1.1.5-3
+MARKER python-xcbgen 1.17.0-4
+MARKER xcb-proto 1.17.0-4
+MARKER xorg-util-macros 1.20.2-1
+MARKER xorgproto 2026.1-1
+MARKER xtrans 1.6.0-1

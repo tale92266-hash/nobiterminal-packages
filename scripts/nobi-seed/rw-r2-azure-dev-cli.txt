@@ -1,0 +1,4 @@
+# ready-wave seed r2-azure-dev-cli targets=azure-dev-cli
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
