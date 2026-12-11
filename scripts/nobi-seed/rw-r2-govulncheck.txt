@@ -1,0 +1,4 @@
+# ready-wave seed r2-govulncheck targets=govulncheck
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

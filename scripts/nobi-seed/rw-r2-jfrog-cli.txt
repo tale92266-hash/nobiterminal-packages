@@ -1,0 +1,4 @@
+# ready-wave seed r2-jfrog-cli targets=jfrog-cli
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

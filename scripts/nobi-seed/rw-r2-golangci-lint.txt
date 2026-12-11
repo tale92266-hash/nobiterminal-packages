@@ -1,0 +1,4 @@
+# ready-wave seed r2-golangci-lint targets=golangci-lint
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
