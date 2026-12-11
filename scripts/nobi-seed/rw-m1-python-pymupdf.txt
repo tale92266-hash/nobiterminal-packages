@@ -124,6 +124,9 @@ PKG libxrender 0.9.13-1 560c84e37364084208eede65cd705c41e936485c4b6ab67c8228586b
 PKG littlecms 2.20-1 52d1f67e6ea91879444fa4f338293ba1e9f8912c624b04075137c11fbebc61d8 https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms_2.20-1_aarch64.deb
 PKG littlecms-static 2.20-1 417a57379e2b14ae446d80dd931aeb4f61a5ff030a672f176e3ea4c2b9afb5c7 https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms-static_2.20-1_aarch64.deb
 PKG littlecms-utils 2.20-1 b4c0dd1ee19a2507e4edf99ef67e842484a420b1a4895c746d15ba2a89294dda https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms-utils_2.20-1_aarch64.deb
+PKG mupdf 1.28.7-1 2149899abd3788a63cdd5fc72066bce2049220532d49ea38c01383ed79e62e1a https://tale92266-hash.github.io/nobiterminal-repo-15/./mupdf_1.28.7-1_aarch64.deb
+PKG mupdf-tools 1.28.7-1 d7b3d5764d444463ac4828f85312d430c871f996aa88f51ed7394a16fc93e965 https://tale92266-hash.github.io/nobiterminal-repo-15/./mupdf-tools_1.28.7-1_aarch64.deb
+PKG python-mupdf 1.28.7-1 154db105827b6d6fff4b529fd8e82aa0241173158f5dcc92b77e01488b030158 https://tale92266-hash.github.io/nobiterminal-repo-15/./python-mupdf_1.28.7-1_aarch64.deb
 PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
 PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
 PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
@@ -302,6 +305,8 @@ MARKER littlecms 2.20-1
 MARKER littlecms-static 2.20-1
 MARKER littlecms-utils 2.20-1
 MARKER mount-utils 2.42.4-1
+MARKER mupdf 1.28.7-1
+MARKER mupdf-tools 1.28.7-1
 MARKER ncurses 6.6.20260307+really6.5.20250830-1
 MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
 MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
@@ -319,6 +324,7 @@ MARKER pcre2grep 10.49-1
 MARKER psmisc 23.7-2
 MARKER python 3.14.10-3
 MARKER python-ensurepip-wheels 3.14.10-3
+MARKER python-mupdf 1.28.7-1
 MARKER python-pip 26.3-1
 MARKER python-pipcl 13-1
 MARKER python-psutil 7.2.2-3
