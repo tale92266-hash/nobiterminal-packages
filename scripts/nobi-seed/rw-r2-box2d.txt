@@ -1,0 +1,4 @@
+# ready-wave seed r2-box2d targets=box2d
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

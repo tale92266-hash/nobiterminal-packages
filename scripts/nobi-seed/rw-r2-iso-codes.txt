@@ -1,0 +1,4 @@
+# ready-wave seed r2-iso-codes targets=iso-codes
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

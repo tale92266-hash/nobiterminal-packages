@@ -1,0 +1,4 @@
+# ready-wave seed r2-zrok2 targets=zrok2
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
