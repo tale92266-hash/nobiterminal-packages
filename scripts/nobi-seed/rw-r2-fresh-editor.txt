@@ -1,0 +1,4 @@
+# ready-wave seed r2-fresh-editor targets=fresh-editor
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

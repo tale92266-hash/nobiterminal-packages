@@ -1,0 +1,104 @@
+# ready-wave seed r2-ghostscript targets=ghostscript
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG aosp-libs 9.0.0-r76-5 91c34806555fbb104d21138086d4ed02a19c055ec9d5b20ed3c2378240765050 https://tale92266-hash.github.io/nobiterminal-repo/./aosp-libs_9.0.0-r76-5_aarch64.deb
+PKG aosp-utils 9.0.0-r76-5 4a61b0d4d4a2e5bc34573784a6e9a76eaa0367880a872e32bdfa71e8d970c620 https://tale92266-hash.github.io/nobiterminal-repo/./aosp-utils_9.0.0-r76-5_aarch64.deb
+PKG brotli 1.2.1-1 db37986703511be40ce60036f389157c198dd14d66fe97256bc05b665c64c7aa https://tale92266-hash.github.io/nobiterminal-repo/./brotli_1.2.1-1_aarch64.deb
+PKG fontconfig 2.18.4-1 9ad74701b37cf1417c57de5d3c1ff44a4dba4c6a3352e437a88dc547aadc9085 https://tale92266-hash.github.io/nobiterminal-repo-11/./fontconfig_2.18.4-1_aarch64.deb
+PKG fontconfig-static 2.18.4-1 73eefe178cd166b2c0f748901b5919d5a47f315c11144fb9ff5bfe9b66ede768 https://tale92266-hash.github.io/nobiterminal-repo-11/./fontconfig-static_2.18.4-1_aarch64.deb
+PKG fontconfig-utils 2.18.4-1 1a28856d7057a6b69d4ebe9262b979e2424d6562e911f9f7bddf1447c50ae380 https://tale92266-hash.github.io/nobiterminal-repo-11/./fontconfig-utils_2.18.4-1_aarch64.deb
+PKG freetype 2.15.0-1 e9382b240c7f80d58879281e21834dd069342d056e4b000ba9eeacda0c7c4b78 https://tale92266-hash.github.io/nobiterminal-repo/./freetype_2.15.0-1_aarch64.deb
+PKG freetype-static 2.15.0-1 029a4fb1b34a16a556c655efc2d69ec4da4345d1b984c5b32ec50e134f4d34cf https://tale92266-hash.github.io/nobiterminal-repo/./freetype-static_2.15.0-1_aarch64.deb
+PKG giflib 6.1.3-1 4f87de480926a6e0be353c5d77fbfc8ec64c846bd993ba3bd7c2af06a97654d9 https://tale92266-hash.github.io/nobiterminal-repo/./giflib_6.1.3-1_aarch64.deb
+PKG giflib-static 6.1.3-1 4cd51ca77631166a7d2247e6759b553fd7bc0434106567744d682da5f18136c7 https://tale92266-hash.github.io/nobiterminal-repo/./giflib-static_6.1.3-1_aarch64.deb
+PKG giflib-utils 6.1.3-1 bbc62047c77b458510e10527f6f836a84076b67babb66c91de7e44d9f22c29a6 https://tale92266-hash.github.io/nobiterminal-repo/./giflib-utils_6.1.3-1_aarch64.deb
+PKG jbig2dec 0.20-3 5b2fc0b2781010ba992d7f1fe478b20e4d947efbdd6008e68a2916c266eedef0 https://tale92266-hash.github.io/nobiterminal-repo-2/./jbig2dec_0.20-3_aarch64.deb
+PKG jbig2dec-static 0.20-3 db1686bb9fee497b5e8f7b20d08cee59a8a18713d3df48f5fcc1920c78a729b7 https://tale92266-hash.github.io/nobiterminal-repo-2/./jbig2dec-static_0.20-3_aarch64.deb
+PKG leptonica 1.87.0-1 ac6e0a33ebcee6076bf666de485a8567065569f6921a90c3c83190e6d4bc397e https://tale92266-hash.github.io/nobiterminal-repo-2/./leptonica_1.87.0-1_aarch64.deb
+PKG leptonica-static 1.87.0-1 f9f451b6e8c1ee3c76d3dda52016dbc07987e5ac4f38b8bd683e3595b8278a6a https://tale92266-hash.github.io/nobiterminal-repo-2/./leptonica-static_1.87.0-1_aarch64.deb
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG bzip2 1.0.8-9 886a2bf85e75e79bba07feb19bc52d2574175b863d2b143d6c99a55b0708cadb https://tale92266-hash.github.io/nobiterminal-repo/./bzip2_1.0.8-9_aarch64.deb
+PKG libbz2 1.0.8-9 033a24c6a2f9ac0f5b6803bdceb373e106b0ab7277352da7d06154a5e9e6d8f2 https://tale92266-hash.github.io/nobiterminal-repo/./libbz2_1.0.8-9_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libexpat 2.11.0-1 b29e84c7e0fea97c744e697d4900d5201deb62a0b029773471b29d19b51abf25 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat_2.11.0-1_aarch64.deb
+PKG libexpat-static 2.11.0-1 b3d7032158ad1d77a99e870f5367ee98968c8b502344ea818a852fbcb7e8d820 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat-static_2.11.0-1_aarch64.deb
+PKG iconv 1.19.1-1 4f42725a949067bf94ce11a81bf454b7d6328e0e926815f5b22a055fb40b523e https://tale92266-hash.github.io/nobiterminal-repo-8/./iconv_1.19.1-1_aarch64.deb
+PKG libiconv 1.19.1-1 ea07de5d56de2fa7f39e71ccaa4a6544259d17a8effdadc691965f1b0b91b05e https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv_1.19.1-1_aarch64.deb
+PKG libiconv-static 1.19.1-1 4ec6841283a329e2d01a35ebd6b3416fc693c90e2177c2d44d892f21d73f0dde https://tale92266-hash.github.io/nobiterminal-repo-8/./libiconv-static_1.19.1-1_aarch64.deb
+PKG libidn 1.44-1 0f57a289f94337e59364323fd166073cb9bba75405cd3c90e5e7d013ea00ffb9 https://tale92266-hash.github.io/nobiterminal-repo/./libidn_1.44-1_aarch64.deb
+PKG libidn-static 1.44-1 949c528383235672a466ff880f90cbbdca312aa827a6201f0d0f7564fb046341 https://tale92266-hash.github.io/nobiterminal-repo/./libidn-static_1.44-1_aarch64.deb
+PKG libjpeg-turbo 3.2.1-1 786e13db45818769580eb492dfa3febc51dee1f0706b446224453d22619aa135 https://tale92266-hash.github.io/nobiterminal-repo-5/./libjpeg-turbo_3.2.1-1_aarch64.deb
+PKG libjpeg-turbo-progs 3.2.1-1 265fb45e4527bcd0b120e545c1517c75fba17f85e2e0cbaa418c54a65ae72d84 https://tale92266-hash.github.io/nobiterminal-repo-4/./libjpeg-turbo-progs_3.2.1-1_aarch64.deb
+PKG libjpeg-turbo-static 3.2.1-1 f3ec1e3e72cac66a0274fd06efd2f2ebe1785706d00be11dd8f1fe10d5a45299 https://tale92266-hash.github.io/nobiterminal-repo-5/./libjpeg-turbo-static_3.2.1-1_aarch64.deb
+PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
+PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
+PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG libpng 1.6.59-1 84aecfe2f249ee397de4500e4676df35c6dc07423acde1738cf9157bd102f03c https://tale92266-hash.github.io/nobiterminal-repo/./libpng_1.6.59-1_aarch64.deb
+PKG libpng-static 1.6.59-1 304254ca2351161a32eb6a37fd56a736e81f9ed6c6988abb597b149ac732cd54 https://tale92266-hash.github.io/nobiterminal-repo/./libpng-static_1.6.59-1_aarch64.deb
+PKG libtiff 4.7.2-1 198797846b3266737eff9b7a61566947e1951a4a4a518ae391f7f6a0c6f250eb https://tale92266-hash.github.io/nobiterminal-repo/./libtiff_4.7.2-1_aarch64.deb
+PKG libtiff-static 4.7.2-1 3a0380c60d65991a353dd979491a0b0e3ad5e3d6094af17d73f6452b15367125 https://tale92266-hash.github.io/nobiterminal-repo/./libtiff-static_4.7.2-1_aarch64.deb
+PKG libtiff-utils 4.7.2-1 ea7b0a2ce37ac6199f836fae961d0bfd2cfbc6f211772c05a1ed57d11a3b12be https://tale92266-hash.github.io/nobiterminal-repo/./libtiff-utils_4.7.2-1_aarch64.deb
+PKG libwebp 1.6.0.0.0.1+really1.6.0-1 024cd22b32bca1900aa99ee3d66965ad79c36c59e298d12e8dda4485c2d020a1 https://tale92266-hash.github.io/nobiterminal-repo/./libwebp_1.6.0.0.0.1+really1.6.0-1_aarch64.deb
+PKG littlecms 2.20-1 52d1f67e6ea91879444fa4f338293ba1e9f8912c624b04075137c11fbebc61d8 https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms_2.20-1_aarch64.deb
+PKG littlecms-static 2.20-1 417a57379e2b14ae446d80dd931aeb4f61a5ff030a672f176e3ea4c2b9afb5c7 https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms-static_2.20-1_aarch64.deb
+PKG littlecms-utils 2.20-1 b4c0dd1ee19a2507e4edf99ef67e842484a420b1a4895c746d15ba2a89294dda https://tale92266-hash.github.io/nobiterminal-repo-8/./littlecms-utils_2.20-1_aarch64.deb
+PKG openjpeg 2.5.4-1 3f58ff8fcc6a369609034536dcdc281ba5e1c22b72043ad25b677b2ef08e7bb6 https://tale92266-hash.github.io/nobiterminal-repo-2/./openjpeg_2.5.4-1_aarch64.deb
+PKG openjpeg-tools 2.5.4-1 ef246b8258341cbe222d3b860ab183efd47a03e0d90804d4a91024d980d76a06 https://tale92266-hash.github.io/nobiterminal-repo-2/./openjpeg-tools_2.5.4-1_aarch64.deb
+PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
+PKG ttf-dejavu 2.37-9 4924aeaf816fe96cffb8809cb66748e428958fd139c150dd8c6ad18e57406d0c https://tale92266-hash.github.io/nobiterminal-repo/./ttf-dejavu_2.37-9_all.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+PKG pzstd 1.6.0-1 59f542c8e2cab53ee9ff55da42a7bea7a45e371c0248e6023a82b0e77c1f100c https://tale92266-hash.github.io/nobiterminal-repo-12/./pzstd_1.6.0-1_aarch64.deb
+PKG zstd 1.6.0-1 2d32d7e389f4aa647c55ffade87446f1595c5be9857e3fc1c03ef016ad84d359 https://tale92266-hash.github.io/nobiterminal-repo-12/./zstd_1.6.0-1_aarch64.deb
+MARKER aosp-libs 9.0.0-r76-5
+MARKER aosp-utils 9.0.0-r76-5
+MARKER brotli 1.2.1-1
+MARKER bzip2 1.0.8-9
+MARKER fontconfig 2.18.4-1
+MARKER fontconfig-static 2.18.4-1
+MARKER fontconfig-utils 2.18.4-1
+MARKER freetype 2.15.0-1
+MARKER freetype-static 2.15.0-1
+MARKER giflib 6.1.3-1
+MARKER giflib-static 6.1.3-1
+MARKER giflib-utils 6.1.3-1
+MARKER iconv 1.19.1-1
+MARKER jbig2dec 0.20-3
+MARKER jbig2dec-static 0.20-3
+MARKER leptonica 1.87.0-1
+MARKER leptonica-static 1.87.0-1
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libbz2 1.0.8-9
+MARKER libc++ 30-1
+MARKER libexpat 2.11.0-1
+MARKER libexpat-static 2.11.0-1
+MARKER libiconv 1.19.1-1
+MARKER libiconv-static 1.19.1-1
+MARKER libidn 1.44-1
+MARKER libidn-static 1.44-1
+MARKER libjpeg-turbo 3.2.1-1
+MARKER libjpeg-turbo-progs 3.2.1-1
+MARKER libjpeg-turbo-static 3.2.1-1
+MARKER liblzma 5.8.5-1
+MARKER liblzma-static 5.8.5-1
+MARKER libpng 1.6.59-1
+MARKER libpng-static 1.6.59-1
+MARKER libtiff 4.7.2-1
+MARKER libtiff-static 4.7.2-1
+MARKER libtiff-utils 4.7.2-1
+MARKER libwebp 1.6.0.0.0.1+really1.6.0-1
+MARKER littlecms 2.20-1
+MARKER littlecms-static 2.20-1
+MARKER littlecms-utils 2.20-1
+MARKER openjpeg 2.5.4-1
+MARKER openjpeg-tools 2.5.4-1
+MARKER pzstd 1.6.0-1
+MARKER resolv-conf 1.3-2
+MARKER ttf-dejavu 2.37-9
+MARKER xz-utils 5.8.5-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
+MARKER zstd 1.6.0-1
