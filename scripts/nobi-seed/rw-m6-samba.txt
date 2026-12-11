@@ -66,6 +66,8 @@ PKG libicu-static 79.1-1 5929242103c11a778e5cbbacf3f574bff74c1544fa67ef0ba2775e7
 PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
 PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
 PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG libmd 1.3.0-1 2a20951828dc763e10a9d340c67c01b6554b20b5f31865fb77e6350733dc0f1e https://tale92266-hash.github.io/nobiterminal-repo-16/./libmd_1.3.0-1_aarch64.deb
+PKG libmd-static 1.3.0-1 a21796e8cc2bb8224ad1206c77b44e44cddda0d187573873a4c58721bee57625 https://tale92266-hash.github.io/nobiterminal-repo-16/./libmd-static_1.3.0-1_aarch64.deb
 PKG libnettle 4.0+really3.10.2-1 e8f57e510cab6adc1a0f59b6b5b5a0a62b12b848da24d5dd3419feb4e3cd04e2 https://tale92266-hash.github.io/nobiterminal-repo/./libnettle_4.0+really3.10.2-1_aarch64.deb
 PKG libnettle-static 4.0+really3.10.2-1 0c6c38b39a54a1289966f1a9bf6974b6c71a2f0d927e40ee6dda7479fa06554e https://tale92266-hash.github.io/nobiterminal-repo/./libnettle-static_4.0+really3.10.2-1_aarch64.deb
 PKG nettle 4.0+really3.10.2-1 0a2cdacb93d30fdf1a5682ce3e8e32fd7ce30dc65480e5b0353426fd8690e1e1 https://tale92266-hash.github.io/nobiterminal-repo/./nettle_4.0+really3.10.2-1_aarch64.deb
@@ -203,6 +205,8 @@ MARKER libicu 79.1-1
 MARKER libicu-static 79.1-1
 MARKER liblzma 5.8.5-1
 MARKER liblzma-static 5.8.5-1
+MARKER libmd 1.3.0-1
+MARKER libmd-static 1.3.0-1
 MARKER libmount 2.42.4-1
 MARKER libnettle 4.0+really3.10.2-1
 MARKER libnettle-static 4.0+really3.10.2-1
