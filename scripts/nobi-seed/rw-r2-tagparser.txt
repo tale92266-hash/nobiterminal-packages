@@ -9,6 +9,7 @@ PKG ca-certificates 1:2026.12.03-1 91776f4f3be52816a5ac7417cb61a836444e5e2b131cd
 PKG ca-certificates-java 1:2026.12.03-1 a8d57056159e5e90af843943c5e707bc9cfd71afe2e3ef688c59f903f74338bf https://tale92266-hash.github.io/nobiterminal-repo-13/./ca-certificates-java_1:2026.12.03-1_all.deb
 PKG gdbm 1.26-2 0eff11badadee5ef8d3e7d52b78a124e06184fc29638009c57a9ba7b6297b623 https://tale92266-hash.github.io/nobiterminal-repo/./gdbm_1.26-2_aarch64.deb
 PKG gdbm-static 1.26-2 594cfb28261a1440b993c2721c237a3186d9f73f39c2d389f9a335aeb50fbd7d https://tale92266-hash.github.io/nobiterminal-repo/./gdbm-static_1.26-2_aarch64.deb
+PKG iso-codes 4.20.1-2 7a3aeff4e6743056682fdc202163d55dcfdfe3eb3a5bad25724f32f56ce838b7 https://tale92266-hash.github.io/nobiterminal-repo-16/./iso-codes_4.20.1-2_all.deb
 PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
 PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
 PKG libandroid-wordexp 0.1-2 7cfac616281512b7f817028a7c9343ea2c3f3d8c409bbbb4b42af3f72901d0bd https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-wordexp_0.1-2_aarch64.deb
@@ -59,6 +60,7 @@ MARKER ca-certificates-java 1:2026.12.03-1
 MARKER gdbm 1.26-2
 MARKER gdbm-static 1.26-2
 MARKER iconv 1.19.1-1
+MARKER iso-codes 4.20.1-2
 MARKER libandroid-support 29-2
 MARKER libandroid-support-static 29-2
 MARKER libandroid-wordexp 0.1-2
