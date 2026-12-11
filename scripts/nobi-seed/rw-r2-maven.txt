@@ -82,6 +82,9 @@ PKG libjpeg-turbo-static 3.2.1-1 f3ec1e3e72cac66a0274fd06efd2f2ebe1785706d00be11
 PKG liblzma 5.8.5-1 74ece865e3dd0516bedbfbaa3b0fd1a4af7416e8234a38cc96d18a1fbfaa688e https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma_5.8.5-1_aarch64.deb
 PKG liblzma-static 5.8.5-1 448ba4405562a148306ee16b9a7729b2dd299379dbe4458cc028010392512e64 https://tale92266-hash.github.io/nobiterminal-repo-13/./liblzma-static_5.8.5-1_aarch64.deb
 PKG xz-utils 5.8.5-1 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac https://tale92266-hash.github.io/nobiterminal-repo-13/./xz-utils_5.8.5-1_aarch64.deb
+PKG lame 4.1-1 0f15fba4fcaa868b73b910bdf779e760b27542d161cf720b05bdf3b11c1846d1 https://tale92266-hash.github.io/nobiterminal-repo-16/./lame_4.1-1_aarch64.deb
+PKG libmp3lame 4.1-1 d55c2f81189f97a19760677284d1382d547145cf570b3d3750b977b1a4bd7ca4 https://tale92266-hash.github.io/nobiterminal-repo-16/./libmp3lame_4.1-1_aarch64.deb
+PKG libmp3lame-static 4.1-1 c22514efb4cc252e2096c4cd13c4be88c5cba73d81621a2887009dbf11c6ee59 https://tale92266-hash.github.io/nobiterminal-repo-16/./libmp3lame-static_4.1-1_aarch64.deb
 PKG libmpg123 1.33.7-1 32e51e40ff0fb740768617cfc04dd13bbd8dd5fd6b21e20a349ff26daffcc620 https://tale92266-hash.github.io/nobiterminal-repo/./libmpg123_1.33.7-1_aarch64.deb
 PKG libmpg123-static 1.33.7-1 66915c5a1c08528b1a782bdc268fe37da86a174ac7b768991dbd2a94d5d528ad https://tale92266-hash.github.io/nobiterminal-repo/./libmpg123-static_1.33.7-1_aarch64.deb
 PKG mpg123 1.33.7-1 8cf2726735c71e55d448c8f5ff303da198628b295e4fe86a9114ed567a3b1c87 https://tale92266-hash.github.io/nobiterminal-repo/./mpg123_1.33.7-1_aarch64.deb
@@ -243,6 +246,7 @@ MARKER glib-cross 2.90.2-1
 MARKER gnutls 3.8.14-1
 MARKER gzip 1.15-1
 MARKER iconv 1.19.1-1
+MARKER lame 4.1-1
 MARKER libandroid-execinfo 0.1-4
 MARKER libandroid-execinfo-static 0.1-4
 MARKER libandroid-glob 0.6-4
@@ -288,6 +292,8 @@ MARKER libltdl 2.6.2-1
 MARKER liblzma 5.8.5-1
 MARKER liblzma-static 5.8.5-1
 MARKER libmount 2.42.4-1
+MARKER libmp3lame 4.1-1
+MARKER libmp3lame-static 4.1-1
 MARKER libmpg123 1.33.7-1
 MARKER libmpg123-static 1.33.7-1
 MARKER libnettle 4.0+really3.10.2-1
