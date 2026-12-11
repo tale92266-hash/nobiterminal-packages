@@ -1,0 +1,4 @@
+# ready-wave seed m18-goreleaser targets=goreleaser
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
