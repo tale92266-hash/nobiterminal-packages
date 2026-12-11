@@ -1,0 +1,4 @@
+# ready-wave seed r2-qrcodegen targets=qrcodegen
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
