@@ -1,0 +1,8 @@
+# ready-wave seed r2-libtdb targets=libtdb
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libbsd 0.12.2-1 ab8bf5e689b283e1125d2e9536408e381cc91c83c264a1bf0814e2a593720b78 https://tale92266-hash.github.io/nobiterminal-repo-2/./libbsd_0.12.2-1_aarch64.deb
+PKG libbsd-static 0.12.2-1 250a6ef453e10d15e3171baaa7b8a162a2528a86407f1821641587e3796b17f0 https://tale92266-hash.github.io/nobiterminal-repo-2/./libbsd-static_0.12.2-1_aarch64.deb
+MARKER libbsd 0.12.2-1
+MARKER libbsd-static 0.12.2-1
