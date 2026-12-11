@@ -1,0 +1,4 @@
+# ready-wave seed r2-uv targets=uv
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
