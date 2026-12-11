@@ -1,0 +1,4 @@
+# ready-wave seed r2-lego targets=lego
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
