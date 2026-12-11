@@ -252,7 +252,7 @@ PKG python 3.14.10-3 e1e63b10107e055db6ef923ab062139f3fcde6b4a5b731e189ae122ed52
 PKG python-ensurepip-wheels 3.14.10-3 76168345fe439678c637e7d112c61388aa8d5c3ba03bed8b57ad03ccb5bc70aa https://tale92266-hash.github.io/nobiterminal-repo-13/./python-ensurepip-wheels_3.14.10-3_all.deb
 PKG python-static 3.14.10-3 d78b47255d5687d8f63ba5fcd983e252ee2b3d33248eb771c0262d70f36ee2bc https://tale92266-hash.github.io/nobiterminal-repo-13/./python-static_3.14.10-3_aarch64.deb
 PKG python-lxml 6.2.1-1 d243ca321663378c4e0ec1717ca929abd044d54a7af618692bff462b03a8e2a6 https://tale92266-hash.github.io/nobiterminal-repo-13/./python-lxml_6.2.1-1_aarch64.deb
-PKG python-pip 26.3-1 48797fa22168835277e6c7ff30fbc89889b4bb1e790b5e57cbfe5b915418ace3 https://tale92266-hash.github.io/nobiterminal-repo-8/./python-pip_26.3-1_all.deb
+PKG python-pip 26.3.1-1 cc0874d2a25a6842a019e680e58ac5a7795a1a04b46ebc5b77c9cb7f4e9e0819 https://tale92266-hash.github.io/nobiterminal-repo-16/./python-pip_26.3.1-1_all.deb
 PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
 PKG readline-static 8.3.6-1 91f45339fb9b4450292bb6aa7f7dbcd0863a2ba5703c687b8e757f4df047e174 https://tale92266-hash.github.io/nobiterminal-repo/./readline-static_8.3.6-1_aarch64.deb
 PKG resolv-conf 1.3-2 c6234582f0e5c4d05adf215118fc7308e8d904a380dc9118104e8ccbd9a66bf8 https://tale92266-hash.github.io/nobiterminal-repo-13/./resolv-conf_1.3-2_all.deb
@@ -550,7 +550,7 @@ MARKER pulseaudio-glib 17.0-6
 MARKER python 3.14.10-3
 MARKER python-ensurepip-wheels 3.14.10-3
 MARKER python-lxml 6.2.1-1
-MARKER python-pip 26.3-1
+MARKER python-pip 26.3.1-1
 MARKER python-static 3.14.10-3
 MARKER python-xcbgen 1.17.0-4
 MARKER pzstd 1.6.0-1

@@ -63,9 +63,9 @@ PKG libcap-ng 2:1.0-1 76962f1729a27861f1bababe47e58055071b6438276e8da79ea15049a2
 PKG libcap-ng-static 2:1.0-1 720e27044e66a620672bf5507d629ca7ee37a21d2c1317d45d4a710faf17f0a6 https://tale92266-hash.github.io/nobiterminal-repo-13/./libcap-ng-static_2:1.0-1_aarch64.deb
 PKG libcpufeatures 0.11.0-1 2f3b59d8504ec0c3334fb2fb9eee9b31cff9336a47ea2f45a0077ed1eb1f4a46 https://tale92266-hash.github.io/nobiterminal-repo-3/./libcpufeatures_0.11.0-1_aarch64.deb
 PKG libcrypt 0.2-7 2cd2bf12a304ab85b8641c616710f24bf9d61a6ceead10088b7ea76c330bcfc7 https://tale92266-hash.github.io/nobiterminal-repo/./libcrypt_0.2-7_aarch64.deb
-PKG curl 8.23.0-1 33ec8ec02963a3037713b30701961536a238f2c427e50c34789b07de1b3f2232 https://tale92266-hash.github.io/nobiterminal-repo/./curl_8.23.0-1_aarch64.deb
-PKG libcurl 8.23.0-1 8aeff1f38d9fb62198afd26830fe26c2f463081b16b94575cb530dfb91727c14 https://tale92266-hash.github.io/nobiterminal-repo/./libcurl_8.23.0-1_aarch64.deb
-PKG libcurl-static 8.23.0-1 9a5bc051b3b12c0d980df90c27fa9115522bb204a684c691721074852b16aa38 https://tale92266-hash.github.io/nobiterminal-repo/./libcurl-static_8.23.0-1_aarch64.deb
+PKG curl 8.24.0-1 f1172d159029e896b18ed4db64c34c37888dbd391317eaff5b10cb87f8028cfe https://tale92266-hash.github.io/nobiterminal-repo-16/./curl_8.24.0-1_aarch64.deb
+PKG libcurl 8.24.0-1 feb732a94c024f61bc9f48a6a87ba39b261def7373d4c7e7896628b77736c485 https://tale92266-hash.github.io/nobiterminal-repo-16/./libcurl_8.24.0-1_aarch64.deb
+PKG libcurl-static 8.24.0-1 af38553f573b0895bdbe4dd1473d96bcab8575667d092296391dedc3e70ac8e2 https://tale92266-hash.github.io/nobiterminal-repo-16/./libcurl-static_8.24.0-1_aarch64.deb
 PKG libexpat 2.11.0-1 b29e84c7e0fea97c744e697d4900d5201deb62a0b029773471b29d19b51abf25 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat_2.11.0-1_aarch64.deb
 PKG libexpat-static 2.11.0-1 b3d7032158ad1d77a99e870f5367ee98968c8b502344ea818a852fbcb7e8d820 https://tale92266-hash.github.io/nobiterminal-repo-12/./libexpat-static_2.11.0-1_aarch64.deb
 PKG libffi 3.8.3-1 51f8f553ba305a701ccc3e93fd20bb6043df97f61cf5b0ae7ac1fe2c776a12f0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libffi_3.8.3-1_aarch64.deb
@@ -145,7 +145,7 @@ PKG psmisc 23.7-2 632cc92782a78472f6d982f78b4420edc59e1f92d388e32921861b9f68ed12
 PKG python 3.14.10-3 e1e63b10107e055db6ef923ab062139f3fcde6b4a5b731e189ae122ed525d536 https://tale92266-hash.github.io/nobiterminal-repo-13/./python_3.14.10-3_aarch64.deb
 PKG python-ensurepip-wheels 3.14.10-3 76168345fe439678c637e7d112c61388aa8d5c3ba03bed8b57ad03ccb5bc70aa https://tale92266-hash.github.io/nobiterminal-repo-13/./python-ensurepip-wheels_3.14.10-3_all.deb
 PKG python-static 3.14.10-3 d78b47255d5687d8f63ba5fcd983e252ee2b3d33248eb771c0262d70f36ee2bc https://tale92266-hash.github.io/nobiterminal-repo-13/./python-static_3.14.10-3_aarch64.deb
-PKG python-pip 26.3-1 48797fa22168835277e6c7ff30fbc89889b4bb1e790b5e57cbfe5b915418ace3 https://tale92266-hash.github.io/nobiterminal-repo-8/./python-pip_26.3-1_all.deb
+PKG python-pip 26.3.1-1 cc0874d2a25a6842a019e680e58ac5a7795a1a04b46ebc5b77c9cb7f4e9e0819 https://tale92266-hash.github.io/nobiterminal-repo-16/./python-pip_26.3.1-1_all.deb
 PKG python-pipcl 13-1 b4b97253589deee7be1fb039abb77519a799256559ad561a25ed3ebff5f8f08a https://tale92266-hash.github.io/nobiterminal-repo-5/./python-pipcl_13-1_all.deb
 PKG python-psutil 7.2.2-3 d5eeb72c6b26e472e7130141bfe3b9981eb74e54e88c82f6eefa681e2bd59ed5 https://tale92266-hash.github.io/nobiterminal-repo-5/./python-psutil_7.2.2-3_aarch64.deb
 PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
@@ -187,7 +187,7 @@ MARKER bsdtar 3.8.11-1
 MARKER bzip2 1.0.8-9
 MARKER ca-certificates 1:2026.12.03-1
 MARKER ca-certificates-java 1:2026.12.03-1
-MARKER curl 8.23.0-1
+MARKER curl 8.24.0-1
 MARKER dash 0.5.13.6-1
 MARKER dialog 1.3-20260721-1
 MARKER dialog-static 1.3-20260721-1
@@ -244,8 +244,8 @@ MARKER libcap-ng 2:1.0-1
 MARKER libcap-ng-static 2:1.0-1
 MARKER libcpufeatures 0.11.0-1
 MARKER libcrypt 0.2-7
-MARKER libcurl 8.23.0-1
-MARKER libcurl-static 8.23.0-1
+MARKER libcurl 8.24.0-1
+MARKER libcurl-static 8.24.0-1
 MARKER libexpat 2.11.0-1
 MARKER libexpat-static 2.11.0-1
 MARKER libfdisk 2.42.4-1
@@ -325,7 +325,7 @@ MARKER psmisc 23.7-2
 MARKER python 3.14.10-3
 MARKER python-ensurepip-wheels 3.14.10-3
 MARKER python-mupdf 1.28.7-1
-MARKER python-pip 26.3-1
+MARKER python-pip 26.3.1-1
 MARKER python-pipcl 13-1
 MARKER python-psutil 7.2.2-3
 MARKER python-static 3.14.10-3
