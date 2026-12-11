@@ -1,0 +1,4 @@
+# ready-wave seed m18-biome2 targets=biome2
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
