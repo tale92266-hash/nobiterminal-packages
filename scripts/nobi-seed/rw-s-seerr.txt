@@ -221,6 +221,7 @@ PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434
 PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
 PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
 PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG nodejs 26.14.0-1 9fab42c4778159a8583f3f9bdc348579a47e9942591198f0e115695024998039 https://tale92266-hash.github.io/nobiterminal-repo-14/./nodejs_26.14.0-1_aarch64.deb
 PKG openexr 3.5.5-1 82f4fdb57cc83a07b4a9760a82f54f232d9d791cbf9abfe0d3c4f6ff751382dd https://tale92266-hash.github.io/nobiterminal-repo-13/./openexr_3.5.5-1_aarch64.deb
 PKG openjpeg 2.5.4-1 3f58ff8fcc6a369609034536dcdc281ba5e1c22b72043ad25b677b2ef08e7bb6 https://tale92266-hash.github.io/nobiterminal-repo-2/./openjpeg_2.5.4-1_aarch64.deb
 PKG openjpeg-tools 2.5.4-1 ef246b8258341cbe222d3b860ab183efd47a03e0d90804d4a91024d980d76a06 https://tale92266-hash.github.io/nobiterminal-repo-2/./openjpeg-tools_2.5.4-1_aarch64.deb
@@ -495,6 +496,7 @@ MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
 MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
 MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
 MARKER nettle 4.0+really3.10.2-1
+MARKER nodejs 26.14.0-1
 MARKER nss-utils 3.135-1
 MARKER openexr 3.5.5-1
 MARKER openjpeg 2.5.4-1
