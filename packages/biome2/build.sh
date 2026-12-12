@@ -11,7 +11,11 @@ TERMUX_PKG_BUILD_IN_SRC=true
 
 termux_step_make() {
 	termux_setup_rust
-	BIOME_VERSION="$TERMUX_PKG_VERSION" cargo build --package biome_cli --jobs "$TERMUX_PKG_MAKE_PROCESSES" --target "$CARGO_TARGET_NAME" --release
+	export CARGO_BUILD_JOBS=2
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+	export CARGO_PROFILE_RELEASE_DEBUG=0
+	BIOME_VERSION="$TERMUX_PKG_VERSION" cargo build --package biome_cli --jobs 2 --target "$CARGO_TARGET_NAME" --release
 }
 
 termux_step_make_install() {
