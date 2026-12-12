@@ -1,0 +1,20 @@
+# ready-wave seed r5-go-musicfox targets=go-musicfox
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG flac 1.5.0-2 5a58748d5e5a2c4d573bdf2da27093315edeb09e24446bf0a71e26e15d826343 https://tale92266-hash.github.io/nobiterminal-repo/./flac_1.5.0-2_aarch64.deb
+PKG libflac 1.5.0-2 6f4ea0da6c11f2a9fe47d17bb2a2ad9635ea30c3c8cc9161f9be3f6be2635062 https://tale92266-hash.github.io/nobiterminal-repo/./libflac_1.5.0-2_aarch64.deb
+PKG libflac-static 1.5.0-2 1d22d4150d247469990c62d1d112dcce9863a8614447cc08e96c48f3a58b83b7 https://tale92266-hash.github.io/nobiterminal-repo/./libflac-static_1.5.0-2_aarch64.deb
+PKG libogg 1.3.6-2 445c9895dee2355a1709c1085710e49d234b6588eac20e937c7cf2b481ca9fbd https://tale92266-hash.github.io/nobiterminal-repo/./libogg_1.3.6-2_aarch64.deb
+PKG libogg-static 1.3.6-2 37e7b5f8bcd3195b41180c5619c7fc2ed4effcf5ec4f442e4af4fc89e2b115d8 https://tale92266-hash.github.io/nobiterminal-repo/./libogg-static_1.3.6-2_aarch64.deb
+PKG libvorbis 1.3.7-5 3ff85bada0e3d969c7423e82251fa47af7c0917d6780656153548c06f1d9169e https://tale92266-hash.github.io/nobiterminal-repo/./libvorbis_1.3.7-5_aarch64.deb
+PKG libvorbis-static 1.3.7-5 2355f2ebb9b85a4314239908a59d3f59a70db6da93744623b4794701d31fbe4e https://tale92266-hash.github.io/nobiterminal-repo/./libvorbis-static_1.3.7-5_aarch64.deb
+MARKER flac 1.5.0-2
+MARKER libc++ 30-1
+MARKER libflac 1.5.0-2
+MARKER libflac-static 1.5.0-2
+MARKER libogg 1.3.6-2
+MARKER libogg-static 1.3.6-2
+MARKER libvorbis 1.3.7-5
+MARKER libvorbis-static 1.3.7-5
