@@ -26,6 +26,7 @@ termux_step_post_configure() {
 	sed -i -E 's|(build-type:\s*)Custom|\1Simple|' entropy/entropy.cabal
 
 	echo "packages: splitmix entropy" >>cabal.project.local
+	echo "constraints: modern-uri < 1.0" >>cabal.project.local
 
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == false ]]; then # We do not need iserv for on device builds.
 		termux_setup_ghc_iserv
