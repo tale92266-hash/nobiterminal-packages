@@ -1,0 +1,4 @@
+# ready-wave seed r3-vulkan-loader targets=vulkan-loader
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

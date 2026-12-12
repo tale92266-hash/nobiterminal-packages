@@ -1,0 +1,4 @@
+# ready-wave seed r3-vale targets=vale
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
