@@ -22,6 +22,8 @@ PKG glib 2.90.2-1 66c0b68210da0f67e2ea06bea82d3a5b154d65f8e3cce0f541ec00a82d98a1
 PKG glib-cross 2.90.2-1 436f94ba9520e9d1fe8f625f4f2cfe8509034581619ec46bd846c13fe8c15f2d https://tale92266-hash.github.io/nobiterminal-repo-12/./glib-cross_2.90.2-1_all.deb
 PKG g-ir-scanner 1.86.0-3 787d4bc6b300708077db523ef3858199a9580289d3bedde0d5ad1e7054885727 https://tale92266-hash.github.io/nobiterminal-repo/./g-ir-scanner_1.86.0-3_aarch64.deb
 PKG gobject-introspection 1.86.0-3 fbb58ca4445dc9aab50666a9ccb41b2580633ddba6d2f7481fd70a6a7babc100 https://tale92266-hash.github.io/nobiterminal-repo/./gobject-introspection_1.86.0-3_aarch64.deb
+PKG gst-plugins-base 1.28.10-1 c4c3d89e26246092cb09a40d8d791afdc77f0413847ca4a966c4403efae2141a https://tale92266-hash.github.io/nobiterminal-repo-16/./gst-plugins-base_1.28.10-1_aarch64.deb
+PKG gstreamer 1.28.10-1 65e868cb5ca57d268580242c9d4f380db2e6ec217a62c0a5fec2fa11c90055f6 https://tale92266-hash.github.io/nobiterminal-repo-16/./gstreamer_1.28.10-1_aarch64.deb
 PKG gzip 1.15-1 716a4f5eb722350a4498957218d16154d836c33d3dfa1b6e876a06a1a1fdefe1 https://tale92266-hash.github.io/nobiterminal-repo/./gzip_1.15-1_aarch64.deb
 PKG ldd 0.3-3 3e9fa210a0a074a9741f2e702f8ae3560844fbcd6a38d2b0c52708118c17f5e4 https://tale92266-hash.github.io/nobiterminal-repo-3/./ldd_0.3-3_aarch64.deb
 PKG libandroid-glob 0.6-4 3d3bd53558687c6d3bad9bf5d6d24b1e2b798a8e2cd6ac3f5ef4ecf3a34676b2 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-glob_0.6-4_aarch64.deb
@@ -160,6 +162,8 @@ MARKER gdbm-static 1.26-2
 MARKER glib 2.90.2-1
 MARKER glib-cross 2.90.2-1
 MARKER gobject-introspection 1.86.0-3
+MARKER gst-plugins-base 1.28.10-1
+MARKER gstreamer 1.28.10-1
 MARKER gzip 1.15-1
 MARKER iconv 1.19.1-1
 MARKER ldd 0.3-3
