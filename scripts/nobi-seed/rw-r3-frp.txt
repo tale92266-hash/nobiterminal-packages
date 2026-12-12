@@ -1,0 +1,4 @@
+# ready-wave seed r3-frp targets=frp
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
