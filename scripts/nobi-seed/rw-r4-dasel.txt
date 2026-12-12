@@ -1,0 +1,4 @@
+# ready-wave seed r4-dasel targets=dasel
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

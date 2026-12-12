@@ -1,0 +1,10 @@
+# ready-wave seed r4-clvk targets=clvk
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG vulkan-headers 1.4.371-1 621345a2ac6366fffb7b669a539c6b5a5de9e22b2316ed8995e5538088d9661b https://tale92266-hash.github.io/nobiterminal-repo-16/./vulkan-headers_1.4.371-1_all.deb
+PKG vulkan-loader-android 30-1 806899445e5b6b03dd8f729ca093050021f6ca1a3d1786b1014620f0f82c868b https://tale92266-hash.github.io/nobiterminal-repo-6/./vulkan-loader-android_30-1_aarch64.deb
+MARKER libc++ 30-1
+MARKER vulkan-headers 1.4.371-1
+MARKER vulkan-loader-android 30-1
