@@ -1,0 +1,8 @@
+# ready-wave seed r5-alembic targets=alembic
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG imath 3.2.3-1 42394dbb366e252ffb66a229e20c702ff38998e22e667db1b4198f7538805d98 https://tale92266-hash.github.io/nobiterminal-repo-2/./imath_3.2.3-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+MARKER imath 3.2.3-1
+MARKER libc++ 30-1
