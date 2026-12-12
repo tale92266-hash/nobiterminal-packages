@@ -1,0 +1,4 @@
+# ready-wave seed r3-libmpdclient targets=libmpdclient
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
