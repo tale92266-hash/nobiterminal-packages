@@ -40,14 +40,18 @@ termux_step_configure() {
 termux_step_make() {
 	(
 		unset CC CFLAGS LDFLAGS
-		./configure --targetos=Termux --cpu="$TERMUX_ARCH" \
+		./configure --targetos=Termux --cpu="$TERMUX_ARCH" --prefix="$TERMUX_PREFIX" \
 			--sysroot="${TERMUX_STANDALONE_TOOLCHAIN}/sysroot/usr" \
 			--tcc-switches="-D__ANDROID_MIN_SDK_VERSION__=$TERMUX_PKG_API_LEVEL"
 		make -j $TERMUX_PKG_MAKE_PROCESSES tcc libtcc1.a
 	)
 
-	./configure --targetos=Termux --cpu="$TERMUX_ARCH" \
+	./configure --targetos=Termux --cpu="$TERMUX_ARCH" --prefix="$TERMUX_PREFIX" \
 		--tcc-switches="-Wl,-rpath=$TERMUX_PREFIX/lib -D__ANDROID_MIN_SDK_VERSION__=$TERMUX_PKG_API_LEVEL"
 	make -j $TERMUX_PKG_MAKE_PROCESSES tcc
 	make doc
+}
+
+termux_step_make_install() {
+	make install prefix="$TERMUX_PREFIX"
 }
