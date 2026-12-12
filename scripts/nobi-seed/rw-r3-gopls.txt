@@ -1,0 +1,4 @@
+# ready-wave seed r3-gopls targets=gopls
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
