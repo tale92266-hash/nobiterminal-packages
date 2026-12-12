@@ -1,0 +1,4 @@
+# ready-wave seed r4-railway-cli targets=railway-cli
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
