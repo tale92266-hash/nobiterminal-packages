@@ -1,0 +1,14 @@
+# ready-wave seed r3-ollama targets=ollama
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-spawn 0.3-1 5d698b6939c561e3b07e5301ffe61d092f4bac23c592a8211b26d6c317c844cb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn_0.3-1_aarch64.deb
+PKG libandroid-spawn-static 0.3-1 e7071b4727c0a150f24d78f648fb4a61909aab38b279daff8951650942303bfb https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-spawn-static_0.3-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG spirv-headers 1.4.363.0-1 7784afd899a2a2361303f87e2b61eabc85748efa08f4cda92919773b968b9166 https://tale92266-hash.github.io/nobiterminal-repo-6/./spirv-headers_1.4.363.0-1_all.deb
+PKG vulkan-headers 1.4.370-1 00e05253ae155b3d92a5d44c79c5597b3d40259ce7d66ba0f7c893a67fd8974c https://tale92266-hash.github.io/nobiterminal-repo-13/./vulkan-headers_1.4.370-1_all.deb
+MARKER libandroid-spawn 0.3-1
+MARKER libandroid-spawn-static 0.3-1
+MARKER libc++ 30-1
+MARKER spirv-headers 1.4.363.0-1
+MARKER vulkan-headers 1.4.370-1
