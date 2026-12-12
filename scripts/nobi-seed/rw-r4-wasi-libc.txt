@@ -1,0 +1,4 @@
+# ready-wave seed r4-wasi-libc targets=wasi-libc
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
