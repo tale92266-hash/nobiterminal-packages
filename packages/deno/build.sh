@@ -2,10 +2,10 @@ TERMUX_PKG_HOMEPAGE=https://deno.land/
 TERMUX_PKG_DESCRIPTION="A modern runtime for JavaScript and TypeScript"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@licy183"
-TERMUX_PKG_VERSION="1:2.9.8"
+TERMUX_PKG_VERSION="1:2.9.9"
 TERMUX_PKG_REVISION=1
-TERMUX_PKG_SRCURL=https://github.com/denoland/deno/releases/download/v${TERMUX_PKG_VERSION:2}/deno_src.tar.gz
-TERMUX_PKG_SHA256=b57d0281c1647effc735f242ba52bc409747fc6ed6ad4946e76f062c67e113eb
+TERMUX_PKG_SRCURL="https://github.com/denoland/deno/releases/download/v${TERMUX_PKG_VERSION:2}/deno_src.tar.gz"
+TERMUX_PKG_SHA256=c48174b9df60e734a2748b8c3b12d2302b26ab83675b2d1a7f1d79ac1b9edf01
 TERMUX_PKG_DEPENDS="libandroid-stub, libffi, libsqlite, zlib"
 TERMUX_PKG_BUILD_DEPENDS="aosp-libs"
 TERMUX_PKG_BUILD_IN_SRC=true
@@ -34,6 +34,8 @@ termux_step_post_get_source() {
 }
 
 termux_step_pre_configure() {
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
 	# Backup source of deno_snapshots
 	mv "$TERMUX_PKG_SRCDIR"/cli/snapshot "$TERMUX_PKG_TMPDIR"/snapshot.orig
 	mkdir -p "$TERMUX_PKG_SRCDIR"/cli/snapshot
@@ -128,7 +130,7 @@ use_jumbo_build=true
 	export V8_FROM_SOURCE=1
 	export CARGO_FEATURE_SIMDUTF=1
 	# TODO: How to track the output of v8's build.rs without passing `-vv`
-	cargo build --jobs "${TERMUX_PKG_MAKE_PROCESSES}" --target "${CARGO_TARGET_NAME}" --release
+	cargo build --jobs 2 --target "${CARGO_TARGET_NAME}" --release
 
 	unset BINDGEN_EXTRA_CLANG_ARGS "$env_name" V8_FROM_SOURCE
 	touch "$__SRC_DIR"/.built
@@ -232,7 +234,7 @@ termux_step_make() {
 
 	# Build cli snapshot generator
 	cargo build ${_release_opt} \
-		--jobs "${TERMUX_PKG_MAKE_PROCESSES}" \
+		--jobs 2 \
 		--target "${CARGO_TARGET_NAME}"  \
 		--manifest-path ./cli/snapshot/Cargo.toml
 
@@ -250,7 +252,7 @@ termux_step_make() {
 
 	# Build deno
 	export DENO_PREBUILT_CLI_SNAPSHOT="$_deno_prebuilt_snapshot_dir/CLI_SNAPSHOT.bin"
-	cargo build --jobs "${TERMUX_PKG_MAKE_PROCESSES}" --target "${CARGO_TARGET_NAME}" ${_release_opt}
+	cargo build --jobs 2 --target "${CARGO_TARGET_NAME}" ${_release_opt}
 }
 
 termux_step_make_install() {
