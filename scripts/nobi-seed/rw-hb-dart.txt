@@ -1,0 +1,4 @@
+# ready-wave seed hb-dart targets=dart
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+

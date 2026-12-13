@@ -4,10 +4,10 @@ TERMUX_PKG_DESCRIPTION="Dart is a general-purpose programming language"
 TERMUX_PKG_LICENSE="BSD 3-Clause"
 TERMUX_PKG_LICENSE_FILE=sdk/LICENSE
 TERMUX_PKG_MAINTAINER=@0x1ACA663
-TERMUX_PKG_VERSION="3.14.0"
+TERMUX_PKG_VERSION="3.14.3"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/dart-lang/sdk/archive/refs/tags/${TERMUX_PKG_VERSION}.tar.gz"
-TERMUX_PKG_SHA256=f9cdd43f4c05d7f8cbd1caea31e3505d1f81c489d008c063c7bc028364844f65
+TERMUX_PKG_SHA256=8605ac66073237f8cb1269822c99a87e8d7d5c1253c60bc58f7780703699ba78
 TERMUX_PKG_BUILD_IN_SRC=true
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_EXCLUDED_ARCHES=i686
@@ -63,7 +63,7 @@ termux_step_make_install() {
 	esac
 
 	cd sdk
-	./tools/build.py --no-rbe --arch ${arch} --mode release --os android create_sdk
+	./tools/build.py -j2 --no-rbe --arch ${arch} --mode release --os android create_sdk
 	mv ./out/ReleaseAndroid${arch^^}/dart-sdk ${TERMUX_PREFIX}/lib
 }
 
