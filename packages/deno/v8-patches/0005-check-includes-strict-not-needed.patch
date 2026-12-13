@@ -1,0 +1,39 @@
+Fix GN "Assignment had no effect" for check_includes_strict in the
+static_library/source_set and executable/shared_library templates:
+the variable is set but never read in template scope, which newer GN
+rejects. Always define it (allowlist => true) and mark not_needed.
+
+--- a/build/config/BUILDCONFIG.gn
++++ b/build/config/BUILDCONFIG.gn
+@@ -627,11 +627,11 @@
+ 
+       if (!defined(check_includes_strict)) {
+         _current_label = get_label_info(":$target_name", "label_no_toolchain")
+-        if (filter_include([ _current_label ],
+-                           CHECK_INCLUDES_STRICT_ALLOWLIST) == []) {
+-          check_includes_strict = false
+-        }
++        check_includes_strict =
++            filter_include([ _current_label ],
++                           CHECK_INCLUDES_STRICT_ALLOWLIST) != []
+       }
++      not_needed([ "check_includes_strict" ])
+ 
+       if (use_libcxx_modules && is_clang) {
+         if (strict_deps) {
+@@ -777,11 +777,11 @@
+ 
+       if (!defined(check_includes_strict)) {
+         _current_label = get_label_info(":$target_name", "label_no_toolchain")
+-        if (filter_include([ _current_label ],
+-                           CHECK_INCLUDES_STRICT_ALLOWLIST) == []) {
+-          check_includes_strict = false
+-        }
++        check_includes_strict =
++            filter_include([ _current_label ],
++                           CHECK_INCLUDES_STRICT_ALLOWLIST) != []
+       }
++      not_needed([ "check_includes_strict" ])
+ 
+       if (use_libcxx_modules && is_clang) {
+         if (strict_deps) {
