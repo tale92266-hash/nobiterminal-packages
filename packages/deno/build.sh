@@ -116,6 +116,7 @@ use_jumbo_build=true
 
 	# shellcheck disable=SC2155 # Ignore command exit-code
 	export GN="$(command -v gn)"
+	export NINJA="$(command -v ninja)"
 
 	# Make build.rs happy
 	ln -sf "$NDK" "$__SRC_DIR"/third_party/android_ndk
