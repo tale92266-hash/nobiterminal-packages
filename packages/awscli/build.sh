@@ -22,6 +22,7 @@ PYTHON=$TERMUX_PREFIX/bin/python
 termux_step_pre_configure() {
 	export LDFLAGS+=" -lm"
 	export AWS_CRT_BUILD_FORCE_STATIC_LIBS=1
+	export AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO=0
 
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == "true" ]]; then
 		return
