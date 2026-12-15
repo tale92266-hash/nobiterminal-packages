@@ -3,10 +3,10 @@ TERMUX_PKG_DESCRIPTION="Universal Command Line Interface for Amazon Web Services
 TERMUX_PKG_LICENSE="Apache-2.0"
 TERMUX_PKG_LICENSE_FILE="LICENSE.txt, exe/assets/THIRD_PARTY_LICENSES"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="2.43.7"
+TERMUX_PKG_VERSION="2.44.0"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/aws/aws-cli/archive/refs/tags/$TERMUX_PKG_VERSION.tar.gz"
-TERMUX_PKG_SHA256=06877cf4e2394f14406f69d42f9c20ae06a9b8849c05f22c59cec0727fa0a405
+TERMUX_PKG_SHA256=c9ad35f5e2f214c5025011d274683ff483243359544c7708f41b40ab8604a4da
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_VERSION_REGEXP="\d+.\d+.\d+"
 TERMUX_PKG_DEPENDS="libandroid-posix-semaphore, libandroid-support, mandoc"
@@ -22,7 +22,6 @@ PYTHON=$TERMUX_PREFIX/bin/python
 termux_step_pre_configure() {
 	export LDFLAGS+=" -lm"
 	export AWS_CRT_BUILD_FORCE_STATIC_LIBS=1
-	export AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO=0
 
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == "true" ]]; then
 		return
