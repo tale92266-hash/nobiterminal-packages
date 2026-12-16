@@ -1,12 +1,13 @@
-TERMUX_PKG_HOMEPAGE=https://github.com/openai/codex
+TERMUX_PKG_HOMEPAGE="https://github.com/openai/codex"
 TERMUX_PKG_DESCRIPTION="Lightweight coding agent that runs in your terminal"
+TERMUX_PKG_REPOLOGY_METADATA_CATEGORY="AI"
 TERMUX_PKG_LICENSE="Apache-2.0, MIT"
 TERMUX_PKG_LICENSE_FILE="../LICENSE, ../NOTICE"
 TERMUX_PKG_MAINTAINER="Gouranga Das Samrat <gouranga.das.khulna@gmail.com>"
-TERMUX_PKG_VERSION="0.169.0"
+TERMUX_PKG_VERSION="0.178.0"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/openai/codex/archive/refs/tags/rust-v$TERMUX_PKG_VERSION.tar.gz"
-TERMUX_PKG_SHA256=d9b6335151f66d1d4ae9123f55553164ff339f30b14f64a358ea78139c4c093e
+TERMUX_PKG_SHA256=44a68c4466567396139c47c29b8e7f254f19eaf442e989246f3d06396720410a
 TERMUX_PKG_DEPENDS="git, libc++, openssl"
 TERMUX_PKG_RECOMMENDS="ripgrep"
 TERMUX_PKG_BUILD_IN_SRC=true
@@ -16,6 +17,10 @@ TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_VERSION_SED_REGEXP='s/rust-v//'
 
 termux_step_pre_configure() {
+	export CARGO_BUILD_JOBS=2
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+	export CARGO_PROFILE_RELEASE_DEBUG=0
 	termux_setup_rust
 
 	cd codex-rs
@@ -143,7 +148,7 @@ use_jumbo_build=true
 	export V8_FROM_SOURCE=1
 	export CARGO_FEATURE_SIMDUTF=1
 	# TODO: How to track the output of v8's build.rs without passing `-vv`
-	cargo build --jobs "${TERMUX_PKG_MAKE_PROCESSES}" --target "${CARGO_TARGET_NAME}" --release
+	cargo build --jobs 2 --target "${CARGO_TARGET_NAME}" --release
 
 	unset BINDGEN_EXTRA_CLANG_ARGS "$env_name" V8_FROM_SOURCE
 	touch "$__SRC_DIR"/.built
@@ -194,7 +199,7 @@ termux_step_make() {
 		-p codex-cli \
 		--bin codex \
 		${_release_opt} \
-		--jobs $TERMUX_PKG_MAKE_PROCESSES \
+		--jobs 2 \
 		--target $CARGO_TARGET_NAME
 
 	# codex runs shell commands and writes files through this helper, which it
@@ -203,7 +208,7 @@ termux_step_make() {
 		-p codex-code-mode-host \
 		--bin codex-code-mode-host \
 		${_release_opt} \
-		--jobs $TERMUX_PKG_MAKE_PROCESSES \
+		--jobs 2 \
 		--target $CARGO_TARGET_NAME
 }
 
