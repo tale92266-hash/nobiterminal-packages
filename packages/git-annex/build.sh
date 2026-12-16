@@ -2,7 +2,7 @@ TERMUX_PKG_HOMEPAGE=https://git-annex.branchable.com
 TERMUX_PKG_DESCRIPTION="Manage large files with git, without storing the file contents in git"
 TERMUX_PKG_LICENSE="AGPL-3.0-or-later"
 TERMUX_PKG_MAINTAINER="Aditya Alok <alok@termux.dev>"
-TERMUX_PKG_VERSION="10.20261113"
+TERMUX_PKG_VERSION="10.20261215"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="git+https://git.joeyh.name/git/git-annex.git"
 TERMUX_PKG_AUTO_UPDATE=true
@@ -10,7 +10,7 @@ TERMUX_PKG_BUILD_IN_SRC=true
 TERMUX_PKG_DEPENDS="botan3, zlib, libandroid-posix-semaphore, libandroid-utimes, libffi, libiconv, libgmp, libmagic, libsqlite"
 TERMUX_PKG_BUILD_DEPENDS="aosp-libs"
 TERMUX_PKG_RECOMMENDS="git, rsync, gnupg"
-TERMUX_PKG_EXTRA_CONFIGURE_ARGS="-f+Production -f+Botan -f+OsPath -f+MagicMime -f+ParallelBuild"
+TERMUX_PKG_EXTRA_CONFIGURE_ARGS="-f+Production -f+Botan -f+OsPath -f+MagicMime"
 
 # This is needed since upstream doesn't support 'shallow' clone.
 termux_step_get_source() {
@@ -59,6 +59,7 @@ termux_step_post_configure() {
 	cat <<-EOF >>cabal.project.local
 		packages: splitmix entropy basement cborg memory xml-conduit persistent-sqlite network-bsd
 		constraints: $constraints
+		jobs: 2
 	EOF
 
 	cabal get cborg-0.2.10.0 && mv cborg{-*,}
