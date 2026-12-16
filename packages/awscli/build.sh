@@ -9,7 +9,7 @@ TERMUX_PKG_SRCURL="https://github.com/aws/aws-cli/archive/refs/tags/$TERMUX_PKG_
 TERMUX_PKG_SHA256=c9ad35f5e2f214c5025011d274683ff483243359544c7708f41b40ab8604a4da
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_VERSION_REGEXP="\d+.\d+.\d+"
-TERMUX_PKG_DEPENDS="libandroid-posix-semaphore, libandroid-support, mandoc"
+TERMUX_PKG_DEPENDS="libandroid-posix-semaphore, libandroid-support, mandoc, openssl"
 TERMUX_PKG_SUGGESTS="groff"
 TERMUX_PKG_BUILD_DEPENDS="aosp-libs, python-pip, cmake, ldd"
 TERMUX_PKG_EXTRA_CONFIGURE_ARGS="
@@ -22,7 +22,7 @@ PYTHON=$TERMUX_PREFIX/bin/python
 termux_step_pre_configure() {
 	export LDFLAGS+=" -lm"
 	export AWS_CRT_BUILD_FORCE_STATIC_LIBS=1
-	export AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO=0
+	export AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO=1
 
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == "true" ]]; then
 		return
