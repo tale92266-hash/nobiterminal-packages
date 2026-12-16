@@ -77,7 +77,7 @@ termux_step_pre_configure() {
 	STRIP=$STRIP \
 	NM=$NM \
 	CXXFILT=$CXXFILT \
-	CFLAGS='$CFLAGS -I$PYTHON_INCLUDE -Wno-error=deprecated-declarations' \
+	CFLAGS='$CFLAGS -I$PYTHON_INCLUDE -I$TERMUX_PREFIX/include -Wno-error=deprecated-declarations' \
 	CPPFLAGS='$CPPFLAGS -I$PYTHON_INCLUDE' \
 	CXXFLAGS='$CXXFLAGS' \
 	LDFLAGS='$LDFLAGS' \
