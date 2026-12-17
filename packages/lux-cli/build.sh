@@ -46,6 +46,10 @@ termux_pkg_auto_update() {
 }
 
 termux_step_host_build() {
+	export CARGO_BUILD_JOBS=2
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+	export CARGO_PROFILE_RELEASE_DEBUG=0
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == "true" ]]; then
 		return
 	fi
@@ -104,7 +108,7 @@ termux_step_pre_configure() {
 }
 
 termux_step_make() {
-	cargo build --jobs "$TERMUX_PKG_MAKE_PROCESSES" --target "$CARGO_TARGET_NAME" --release --frozen
+	cargo build --jobs 2 --target "$CARGO_TARGET_NAME" --release --frozen
 
 	if [[ "$TERMUX_ON_DEVICE_BUILD" == "true" ]]; then
 		# build shell completions
