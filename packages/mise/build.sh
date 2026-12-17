@@ -13,6 +13,10 @@ TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_TAG_TYPE=latest-release-tag
 
 termux_step_pre_configure() {
+	export CARGO_BUILD_JOBS=2
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+	export CARGO_PROFILE_RELEASE_DEBUG=0
 	termux_setup_cmake
 	termux_setup_rust
 
@@ -87,7 +91,7 @@ termux_step_pre_configure() {
 }
 
 termux_step_make() {
-	cargo build --jobs "$TERMUX_PKG_MAKE_PROCESSES" --target "$CARGO_TARGET_NAME" --release
+	cargo build --jobs 2 --target "$CARGO_TARGET_NAME" --release
 }
 
 termux_step_make_install() {
