@@ -3,7 +3,7 @@ TERMUX_PKG_DESCRIPTION="A blazing fast, portable and modular toolkit for Ethereu
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_LICENSE_FILE="LICENSE-MIT"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="1.10.1"
+TERMUX_PKG_VERSION="1.11.0"
 TERMUX_PKG_REVISION=1
 # The Solidity compilers bundled with the package.
 TERMUX_PKG_SOLC_VERSIONS=(
@@ -22,7 +22,7 @@ TERMUX_PKG_SRCURL=(
 	"https://github.com/foundry-rs/foundry/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz"
 )
 TERMUX_PKG_SHA256=(
-	1e841bfbafff399d002168dec44e0ea5cf1b6221836249482c8dd0a870f0ae31
+	a372b8576d44a19fb733b4ee748292c3c3c0fd5031a1d2ccc42256a448444a05
 	ec756e30f26a5a38d028fd6f401ef0a7f5cfbf4a1ce71f76c2e3e1ffb8730672
 	fe76237f513b7d6727a93cd5b83f92747650c8dc5f8f89457a41e8f54119ed38
 	5e8d58dff551a18205e325c22f1a3b194058efbdc128853afd75d31b0568216d
@@ -200,6 +200,7 @@ termux_step_pre_configure() {
 		! -wholename ./vendor/rustls-platform-verifier \
 		! -wholename ./vendor/svm-rs \
 		! -wholename ./vendor/waitpid-any \
+		! -wholename ./vendor/mpp \
 		-exec rm -rf '{}' \;
 
 	local cc_patch="$TERMUX_PKG_BUILDER_DIR/rust-cc-do-not-concatenate-all-the-CFLAGS.diff"
@@ -230,11 +231,15 @@ termux_step_pre_configure() {
 	local waitpid_any_patch="$TERMUX_PKG_BUILDER_DIR/waitpid-any-patch.diff"
 	patch -p1 -d vendor/waitpid-any < "$waitpid_any_patch"
 
+	local mpp_patch="$TERMUX_PKG_BUILDER_DIR/mpp-st-mode-32bit.diff"
+	patch -p1 -d vendor/mpp < "$mpp_patch"
+
 	sed -i '/\[patch.crates-io\]/a cc = { path = "./vendor/cc" }' Cargo.toml
 	sed -i '/\[patch.crates-io\]/a aws-lc-sys = { path = "./vendor/aws-lc-sys" }' Cargo.toml
 	sed -i '/\[patch.crates-io\]/a rustls-platform-verifier = { path = "./vendor/rustls-platform-verifier" }' Cargo.toml
 	sed -i '/\[patch.crates-io\]/a waitpid-any = { path = "./vendor/waitpid-any" }' Cargo.toml
 	sed -i '/\[patch.crates-io\]/a svm-rs = { path = "./vendor/svm-rs" }' Cargo.toml
+	printf '\n[patch."https://github.com/tempoxyz/mpp-rs"]\nmpp = { path = "./vendor/mpp" }\n' >> Cargo.toml
 }
 
 termux_step_make() {
