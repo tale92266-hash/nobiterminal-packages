@@ -1,0 +1,8 @@
+# ready-wave seed dw-dw2-mautrix-whatsapp targets=mautrix-whatsapp
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+PKG libolm 3.2.16-3 c279079727475e132a486c5ec4558bfd03c4aa08e17b8755fd6e09ccbe149cb7 https://tale92266-hash.github.io/nobiterminal-repo-4/./libolm_3.2.16-3_aarch64.deb
+MARKER libandroid-execinfo 0.1-4
+MARKER libolm 3.2.16-3
