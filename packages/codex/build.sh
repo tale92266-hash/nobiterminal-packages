@@ -4,10 +4,10 @@ TERMUX_PKG_REPOLOGY_METADATA_CATEGORY="AI"
 TERMUX_PKG_LICENSE="Apache-2.0, MIT"
 TERMUX_PKG_LICENSE_FILE="../LICENSE, ../NOTICE"
 TERMUX_PKG_MAINTAINER="Gouranga Das Samrat <gouranga.das.khulna@gmail.com>"
-TERMUX_PKG_VERSION="0.178.0"
+TERMUX_PKG_VERSION="0.179.0"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/openai/codex/archive/refs/tags/rust-v$TERMUX_PKG_VERSION.tar.gz"
-TERMUX_PKG_SHA256=44a68c4466567396139c47c29b8e7f254f19eaf442e989246f3d06396720410a
+TERMUX_PKG_SHA256=98ef2037f59f44e1f2063ec21db3db1ea317a92c73aba212ee05a7d3227f6f57
 TERMUX_PKG_DEPENDS="git, libc++, openssl"
 TERMUX_PKG_RECOMMENDS="ripgrep"
 TERMUX_PKG_BUILD_IN_SRC=true
@@ -20,7 +20,6 @@ termux_step_pre_configure() {
 	export CARGO_BUILD_JOBS=2
 	export CARGO_PROFILE_RELEASE_LTO=false
 	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
-	export CARGO_PROFILE_RELEASE_DEBUG=0
 	termux_setup_rust
 
 	cd codex-rs
@@ -148,7 +147,7 @@ use_jumbo_build=true
 	export V8_FROM_SOURCE=1
 	export CARGO_FEATURE_SIMDUTF=1
 	# TODO: How to track the output of v8's build.rs without passing `-vv`
-	cargo build --jobs 2 --target "${CARGO_TARGET_NAME}" --release
+	cargo build --jobs "${TERMUX_PKG_MAKE_PROCESSES}" --target "${CARGO_TARGET_NAME}" --release
 
 	unset BINDGEN_EXTRA_CLANG_ARGS "$env_name" V8_FROM_SOURCE
 	touch "$__SRC_DIR"/.built
@@ -190,6 +189,11 @@ termux_step_make() {
 		export CARGO_TARGET_${env_name}_RUSTFLAGS+=" -C link-arg=$($CC -print-libgcc-file-name)"
 	fi
 
+	# Reduce memory usage on CI: drop LTO and debuginfo, and cap rustc jobs.
+	export CARGO_PROFILE_RELEASE_LTO=off
+	export CARGO_PROFILE_RELEASE_DEBUG=0
+	local _jobs=2
+
 	local _release_opt="--release"
 	if [ "$TERMUX_DEBUG_BUILD" = "true" ]; then
 		_release_opt=
@@ -199,7 +203,7 @@ termux_step_make() {
 		-p codex-cli \
 		--bin codex \
 		${_release_opt} \
-		--jobs 2 \
+		--jobs "$_jobs" \
 		--target $CARGO_TARGET_NAME
 
 	# codex runs shell commands and writes files through this helper, which it
@@ -208,7 +212,7 @@ termux_step_make() {
 		-p codex-code-mode-host \
 		--bin codex-code-mode-host \
 		${_release_opt} \
-		--jobs 2 \
+		--jobs "$_jobs" \
 		--target $CARGO_TARGET_NAME
 }
 
