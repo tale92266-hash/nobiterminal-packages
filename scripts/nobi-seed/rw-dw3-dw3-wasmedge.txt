@@ -1,0 +1,12 @@
+# ready-wave seed dw3-dw3-wasmedge targets=wasmedge
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+PKG fmt 1:12.2.1-1 05594d20b7af753214627b6195e5516bb6537270fe033028413e765cd89c4b74 https://tale92266-hash.github.io/nobiterminal-repo-10/./fmt_1:12.2.1-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libspdlog 1.17.0-2 20ca58cfc82c4df6a2e546a70759d611106e79467390dad5064efea06d286d12 https://tale92266-hash.github.io/nobiterminal-repo-3/./libspdlog_1.17.0-2_aarch64.deb
+MARKER fmt 1:12.2.1-1
+MARKER libandroid-execinfo 0.1-4
+MARKER libc++ 30-1
+MARKER libspdlog 1.17.0-2
