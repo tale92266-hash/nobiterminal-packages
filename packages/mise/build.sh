@@ -2,10 +2,10 @@ TERMUX_PKG_HOMEPAGE=https://mise.jdx.dev/
 TERMUX_PKG_DESCRIPTION="dev tools, env vars, task runner"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="2026.12.10"
+TERMUX_PKG_VERSION="2026.12.12"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/jdx/mise/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz"
-TERMUX_PKG_SHA256=6424116af8a10bcc57b331da1a0f0ce85249d20ff95e4f568533818063a4a146
+TERMUX_PKG_SHA256=7ed432dfd7b95e2b0e99168c6d505c5f42f3ce262cc11e5838c5acff4b3f8b12
 TERMUX_PKG_DEPENDS="bzip2, openssl"
 TERMUX_PKG_BUILD_IN_SRC=true
 TERMUX_PKG_MAKE_PROCESSES=1
@@ -13,10 +13,6 @@ TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_UPDATE_TAG_TYPE=latest-release-tag
 
 termux_step_pre_configure() {
-	export CARGO_BUILD_JOBS=2
-	export CARGO_PROFILE_RELEASE_LTO=false
-	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
-	export CARGO_PROFILE_RELEASE_DEBUG=0
 	termux_setup_cmake
 	termux_setup_rust
 
@@ -91,7 +87,7 @@ termux_step_pre_configure() {
 }
 
 termux_step_make() {
-	cargo build --jobs 2 --target "$CARGO_TARGET_NAME" --release
+	cargo build --jobs "$TERMUX_PKG_MAKE_PROCESSES" --target "$CARGO_TARGET_NAME" --release
 }
 
 termux_step_make_install() {
