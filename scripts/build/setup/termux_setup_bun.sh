@@ -1,8 +1,8 @@
 # shellcheck shell=bash
 
 termux_setup_bun() {
-	local TERMUX_BUN_VERSION="${TERMUX_BUN_VERSION:-1.4.3}"
-	local TERMUX_BUN_SHA256="3e730528d89775f03f87f05c06787c4df4099d0a37f3f252e7b829cb23816e18"
+	local TERMUX_BUN_VERSION="${TERMUX_BUN_VERSION:-1.5.0}"
+	local TERMUX_BUN_SHA256="a88270d43012c3dd0bf41f1977af753851c383b179c889ae1dba822c43533b8e"
 
 	if [[ "${TERMUX_ON_DEVICE_BUILD}" == "true" ]]; then
 		if ! command -v bun; then

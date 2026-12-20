@@ -181,10 +181,13 @@ termux_step_make() {
 	__swap_native "*/bun-pty/rust-pty/target/release/${_PTY_LIB}" "$_RUST_PTY_LIB"
 
 	local chunk
-	chunk="$(grep -rl 'function getCurrentNodeAssetTarget' node_modules/.bun/@opentui+core@*/node_modules/@opentui/core/chunk-bun-*.js)"
-	[[ "$(printf '%s\n' "$chunk" | wc -l)" == 1 ]] || termux_error_exit "Unexpected opentui loader chunks: $chunk"
-	patch -p1 "$chunk" -i "$TERMUX_PKG_BUILDER_DIR/opentui-loader-android.diff"
-	patch -p1 "$chunk" -i "$TERMUX_PKG_BUILDER_DIR/opentui-android-tagged-pointers.diff"
+	local -a chunks=()
+	mapfile -t chunks < <(grep -rl 'function getCurrentNodeAssetTarget' node_modules/.bun/@opentui+core@*/node_modules/@opentui/core/chunk-bun-*.js || true)
+	[[ ${#chunks[@]} -ge 1 ]] || termux_error_exit "No opentui loader chunks found"
+	for chunk in "${chunks[@]}"; do
+		patch -p1 "$chunk" -i "$TERMUX_PKG_BUILDER_DIR/opentui-loader-android.diff"
+		patch -p1 "$chunk" -i "$TERMUX_PKG_BUILDER_DIR/opentui-android-tagged-pointers.diff"
+	done
 
 	cd packages/cli
 	OPENCODE_TARGET="linux-${_ARCH}-android" \
