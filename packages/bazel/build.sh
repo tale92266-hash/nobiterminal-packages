@@ -151,6 +151,7 @@ termux_step_configure() {
 
 	# Instantiate termux-cross template
 	mv termux-cross/toolchain/template termux-cross/toolchain/$TERMUX_ARCH
+	chmod +x termux-cross/toolchain/$TERMUX_ARCH/bin/wrapper.sh
 	local _file
 	for _file in $AR $CC $CXX $LD $NM $OBJDUMP $STRIP; do
 		ln -sf wrapper.sh termux-cross/toolchain/$TERMUX_ARCH/bin/$(basename $_file)
