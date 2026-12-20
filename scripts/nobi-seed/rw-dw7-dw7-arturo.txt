@@ -1,0 +1,52 @@
+# ready-wave seed dw7-dw7-arturo targets=arturo
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+PKG libandroid-support 29-2 04f3aada8395e9f73f1f17aa778aa6b281baa8bf121c053829167500b8a22975 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support_29-2_aarch64.deb
+PKG libandroid-support-static 29-2 f6a25005d70b127564025b1f48d3d38a8ddb2d065cce6784b8e25f6d8d7c5f7a https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-support-static_29-2_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG libgmp 6.3.0-3 9c3ee9658e42b3aa58d0914dbd13edd81df5484b958d79b1511c8e6074eb7cd3 https://tale92266-hash.github.io/nobiterminal-repo/./libgmp_6.3.0-3_aarch64.deb
+PKG libgmp-static 6.3.0-3 fdbaaa5d1410150e596eeed335527c3a12539858c8acf7267fb7d3ee80cec985 https://tale92266-hash.github.io/nobiterminal-repo/./libgmp-static_6.3.0-3_aarch64.deb
+PKG libsqlite 3.55.0-1 1198d2f8061c2187a465c200a16b283c9093ccfba5ee79c7792e44a3610f7ea0 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite_3.55.0-1_aarch64.deb
+PKG libsqlite-static 3.55.0-1 419d061e93758236649ee3844454c12d2f155617a268e6100f3f3bae6ea120a3 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-static_3.55.0-1_aarch64.deb
+PKG libsqlite-tcl 3.55.0-1 422f8edf8c4bd1bf24a67e1fb4166b82a163757b6d293c25cf44ae565f14f8d6 https://tale92266-hash.github.io/nobiterminal-repo-13/./libsqlite-tcl_3.55.0-1_aarch64.deb
+PKG sqlite 3.55.0-1 7aa4a36d28aee22e7a53d21386de3f35368f2f07adc466f32d07bd5d2871510a https://tale92266-hash.github.io/nobiterminal-repo-13/./sqlite_3.55.0-1_aarch64.deb
+PKG ncurses 6.6.20260307+really6.5.20250830-1 6cfddf76e8f9a8912425062962cf9a27118e2cc8caf8f5c8ffbe311dd3c802b7 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-static 6.6.20260307+really6.5.20250830-1 636e5f627e8cac987fc7634c434dd9915dded9f8d760bc46ca8a89c2c713424c https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs 6.6.20260307+really6.5.20250830-1 06266ee39f8dbcf25c18512f1d889001b3a845772ef95f27293c7814f2eed1b6 https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1 27e54969ab74593812f413bff991af949adee271bb184519e71a666dd2104ddc https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-ui-libs-static_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG ncurses-utils 6.6.20260307+really6.5.20250830-1 b4f5f92c056d0c108fbb1adfd9b32b9899597bb433865416bb668c81199d58cf https://tale92266-hash.github.io/nobiterminal-repo/./ncurses-utils_6.6.20260307+really6.5.20250830-1_aarch64.deb
+PKG libpcreposix 8.45-3 4b49f0aebbacb1da96ef8f7a80a2c2fafea1a648d74352c011894a8d01168f59 https://tale92266-hash.github.io/nobiterminal-repo-2/./libpcreposix_8.45-3_aarch64.deb
+PKG pcre 8.45-3 bf9ef58b6cf3feab4888216f5d77834d0a569a2d5709cf84aec5552c22ecc526 https://tale92266-hash.github.io/nobiterminal-repo-2/./pcre_8.45-3_aarch64.deb
+PKG pcre-static 8.45-3 8be2cc0e6d5a1058a606b1574155cafd49ab373723f7930437592d2a28bd9cdc https://tale92266-hash.github.io/nobiterminal-repo-2/./pcre-static_8.45-3_aarch64.deb
+PKG pcregrep 8.45-3 9220ecbfeb261415ca2c06f2e30c365670a17ca014d63775bcc617e066103379 https://tale92266-hash.github.io/nobiterminal-repo-2/./pcregrep_8.45-3_aarch64.deb
+PKG readline 8.3.6-1 2afc5f331c68a03dee5dee5db2af7470fcc83cc8f40d7870823a6e3356737c61 https://tale92266-hash.github.io/nobiterminal-repo/./readline_8.3.6-1_aarch64.deb
+PKG readline-static 8.3.6-1 91f45339fb9b4450292bb6aa7f7dbcd0863a2ba5703c687b8e757f4df047e174 https://tale92266-hash.github.io/nobiterminal-repo/./readline-static_8.3.6-1_aarch64.deb
+PKG tcl 9.1.0-1 9ddc4dc629c8e931c04691b3799d8cf17e84e3428bc838cb10a73ac8ff51fbaf https://tale92266-hash.github.io/nobiterminal-repo-13/./tcl_9.1.0-1_aarch64.deb
+PKG zlib 1.4-1 bd018343f91aeccbf9d348a1f52aa4cdfb7d33937eff2931f86bfedf10e3213a https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib_1.4-1_aarch64.deb
+PKG zlib-static 1.4-1 2ec6f76912e68b79d1f6832135bae7f80fe57c1ec1a349b4a7d3191520191c86 https://tale92266-hash.github.io/nobiterminal-repo-8/./zlib-static_1.4-1_aarch64.deb
+MARKER libandroid-execinfo 0.1-4
+MARKER libandroid-support 29-2
+MARKER libandroid-support-static 29-2
+MARKER libc++ 30-1
+MARKER libgmp 6.3.0-3
+MARKER libgmp-static 6.3.0-3
+MARKER libpcreposix 8.45-3
+MARKER libsqlite 3.55.0-1
+MARKER libsqlite-static 3.55.0-1
+MARKER libsqlite-tcl 3.55.0-1
+MARKER ncurses 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-ui-libs-static 6.6.20260307+really6.5.20250830-1
+MARKER ncurses-utils 6.6.20260307+really6.5.20250830-1
+MARKER pcre 8.45-3
+MARKER pcre-static 8.45-3
+MARKER pcregrep 8.45-3
+MARKER readline 8.3.6-1
+MARKER readline-static 8.3.6-1
+MARKER sqlite 3.55.0-1
+MARKER tcl 9.1.0-1
+MARKER zlib 1.4-1
+MARKER zlib-static 1.4-1
