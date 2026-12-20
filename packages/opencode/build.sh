@@ -26,6 +26,10 @@ __fetch_dep() {
 }
 
 termux_step_post_get_source() {
+	export CARGO_BUILD_JOBS=2
+	export CARGO_PROFILE_RELEASE_LTO=false
+	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+	export CARGO_PROFILE_RELEASE_DEBUG=0
 	__fetch_dep opentui anomalyco/opentui \
 		"$(jq -r '.workspaces.catalog["@opentui/core"]' package.json)"
 	__fetch_dep bun-pty sursaone/bun-pty \
