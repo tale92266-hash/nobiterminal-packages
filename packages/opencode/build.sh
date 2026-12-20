@@ -3,10 +3,10 @@ TERMUX_PKG_DESCRIPTION="The open source AI coding agent"
 TERMUX_PKG_REPOLOGY_METADATA_CATEGORY="AI"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="Gouranga Das Samrat <gouranga.das.khulna@gmail.com>"
-TERMUX_PKG_VERSION="2.6.4"
+TERMUX_PKG_VERSION="2.6.5"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/anomalyco/opencode/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz"
-TERMUX_PKG_SHA256=a0bbd1d6f098793f713d7413e2ede9b6ed44099ca724e182f70c007c64a94bf1
+TERMUX_PKG_SHA256=041fc07d28077f657c7d9350af017a7080d9a40fd640707c7e2a3c1577e1e63f
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_DEPENDS="bun, libc++, ripgrep"
 TERMUX_PKG_RECOMMENDS="git"
@@ -26,10 +26,6 @@ __fetch_dep() {
 }
 
 termux_step_post_get_source() {
-	export CARGO_BUILD_JOBS=2
-	export CARGO_PROFILE_RELEASE_LTO=false
-	export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
-	export CARGO_PROFILE_RELEASE_DEBUG=0
 	__fetch_dep opentui anomalyco/opentui \
 		"$(jq -r '.workspaces.catalog["@opentui/core"]' package.json)"
 	__fetch_dep bun-pty sursaone/bun-pty \
