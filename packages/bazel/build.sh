@@ -4,10 +4,10 @@ TERMUX_PKG_HOMEPAGE=https://bazel.build/
 TERMUX_PKG_DESCRIPTION="Correct, reproducible, and fast builds for everyone"
 TERMUX_PKG_LICENSE="Apache-2.0"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="9.3.3"
+TERMUX_PKG_VERSION="9.4.0"
 TERMUX_PKG_REVISION=1
 TERMUX_PKG_SRCURL="https://github.com/bazelbuild/bazel/releases/download/$TERMUX_PKG_VERSION/bazel-$TERMUX_PKG_VERSION-dist.zip"
-TERMUX_PKG_SHA256=d78e9aa4edd22076affca23c04d376a031982d63f75cbee16d0233fe3e848149
+TERMUX_PKG_SHA256=56d5b5ed0f5a3d7abbc4260d011b08fed3f2f48f1e61682cde0630d4cb313bd3
 TERMUX_PKG_DEPENDS="ca-certificates, libarchive, openjdk-21, patch, unzip, zip"
 TERMUX_PKG_BUILD_DEPENDS="libandroid-spawn-static, patch, unzip, zip"
 TERMUX_PKG_ANTI_BUILD_DEPENDS="openjdk-21"
@@ -151,7 +151,6 @@ termux_step_configure() {
 
 	# Instantiate termux-cross template
 	mv termux-cross/toolchain/template termux-cross/toolchain/$TERMUX_ARCH
-	chmod +x termux-cross/toolchain/$TERMUX_ARCH/bin/wrapper.sh
 	local _file
 	for _file in $AR $CC $CXX $LD $NM $OBJDUMP $STRIP; do
 		ln -sf wrapper.sh termux-cross/toolchain/$TERMUX_ARCH/bin/$(basename $_file)
@@ -175,7 +174,6 @@ termux_step_make() {
 	unset CC CXX CFLAGS CXXFLAGS CPPFLAGS LDFLAGS AR AS CPP LD RANLIB READELF STRIP
 	export XDG_CACHE_HOME="$TERMUX_PKG_TMPDIR/fake-xdg-cache-home"
 	bazelisk build \
-		--spawn_strategy=local \
 		--action_env=PATH \
 		--extra_toolchains=//termux-cross/toolchain/$TERMUX_ARCH:${TERMUX_ARCH}_linux_toolchain \
 		--host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
