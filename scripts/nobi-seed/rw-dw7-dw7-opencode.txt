@@ -1,0 +1,24 @@
+# ready-wave seed dw7-dw7-opencode targets=opencode
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+PKG bun 1.5.0-1 4c5e1e87c07f295b4fb17cffcee33dcfc309399f40299d136e4ec01df1d98aba https://github.com/tale92266-hash/nobiterminal-repo/releases/download/bigfiles-v64/bun_1.5.0-1_aarch64.deb
+PKG libc++ 30-1 a74e9e3ef99f8dcc992300ec10384747008e70b062a07648091ed59c07705824 https://tale92266-hash.github.io/nobiterminal-repo/./libc++_30-1_aarch64.deb
+PKG icu-devtools 79.1-1 44bc64ae5a389044d06dcc0c5614e1c7baa2ef100665f722282a81067d450586 https://tale92266-hash.github.io/nobiterminal-repo-8/./icu-devtools_79.1-1_aarch64.deb
+PKG libicu 79.1-1 7a8a3210b25e343bf3a846b95c277fa853899df84bcda26baefcd91e3c81389f https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu_79.1-1_aarch64.deb
+PKG libicu-static 79.1-1 5929242103c11a778e5cbbacf3f574bff74c1544fa67ef0ba2775e7105570160 https://tale92266-hash.github.io/nobiterminal-repo-8/./libicu-static_79.1-1_aarch64.deb
+PKG pcre2 10.50-1 8dad289df2c86ad27f08a5df5bfe95a500f976e8ad46da6257d26a66dbe44163 https://tale92266-hash.github.io/nobiterminal-repo-17/./pcre2_10.50-1_aarch64.deb
+PKG pcre2-static 10.50-1 a0ea9a5eae32b12706baa775764abe0609107852e9ad0ad04b0d9d5dae794b14 https://tale92266-hash.github.io/nobiterminal-repo-17/./pcre2-static_10.50-1_aarch64.deb
+PKG pcre2grep 10.50-1 7f6fe439bf44e3a09b2b3f2954fd04b44716c35350f2834d168b07e8e18ed993 https://tale92266-hash.github.io/nobiterminal-repo-17/./pcre2grep_10.50-1_aarch64.deb
+PKG ripgrep 16.0.0-1 d25e6b4c84dfc3d2aeb3a6e91497636d36c40360bac32aac396114cfc24b8d6a https://tale92266-hash.github.io/nobiterminal-repo-12/./ripgrep_16.0.0-1_aarch64.deb
+MARKER bun 1.5.0-1
+MARKER icu-devtools 79.1-1
+MARKER libandroid-execinfo 0.1-4
+MARKER libc++ 30-1
+MARKER libicu 79.1-1
+MARKER libicu-static 79.1-1
+MARKER pcre2 10.50-1
+MARKER pcre2-static 10.50-1
+MARKER pcre2grep 10.50-1
+MARKER ripgrep 16.0.0-1
