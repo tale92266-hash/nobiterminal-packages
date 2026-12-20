@@ -99,6 +99,10 @@ PKG libnettle-static 4.0+really3.10.2-1 0c6c38b39a54a1289966f1a9bf6974b6c71a2f0d
 PKG nettle 4.0+really3.10.2-1 0a2cdacb93d30fdf1a5682ce3e8e32fd7ce30dc65480e5b0353426fd8690e1e1 https://tale92266-hash.github.io/nobiterminal-repo/./nettle_4.0+really3.10.2-1_aarch64.deb
 PKG libnghttp2 1.71.0-1 0517c3ebbcfbdc16f54def4b145c5285eb543bc025ae94141151fbc4f444fafd https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp2_1.71.0-1_aarch64.deb
 PKG libnghttp2-static 1.71.0-1 2850ca336eefaa9251b8d363c3374ede691a0a58dc049530a5e58b1405520134 https://tale92266-hash.github.io/nobiterminal-repo-8/./libnghttp2-static_1.71.0-1_aarch64.deb
+PKG libnghttp3 1.20.0-1 2cd3e9a31d6befd1f03395378785e505d9ba1e7773f1128b517d247fbd3b2093 https://tale92266-hash.github.io/nobiterminal-repo-19/./libnghttp3_1.20.0-1_aarch64.deb
+PKG libnghttp3-static 1.20.0-1 ec8a97b569cb725919814b3ed5fb944e6fef6ad9008b042c701e534d2b857d78 https://tale92266-hash.github.io/nobiterminal-repo-19/./libnghttp3-static_1.20.0-1_aarch64.deb
+PKG libngtcp2 1.27.0-1 d8a443387e98bf4890e6dceb6f035e73d3d1db23a3b990ed3c636fb6a82a929b https://tale92266-hash.github.io/nobiterminal-repo-19/./libngtcp2_1.27.0-1_aarch64.deb
+PKG libngtcp2-static 1.27.0-1 4220f6f4af9df73639b5216faff4005ddc142e4acdabf173bb5f6139fe21f52f https://tale92266-hash.github.io/nobiterminal-repo-19/./libngtcp2-static_1.27.0-1_aarch64.deb
 PKG libpixman 0.46.4-2 107ee98ad903dd594f1b34634cc816d1c69f3cf58804f391f1c877bcfd94889e https://tale92266-hash.github.io/nobiterminal-repo/./libpixman_0.46.4-2_aarch64.deb
 PKG libpng 1.6.59-1 84aecfe2f249ee397de4500e4676df35c6dc07423acde1738cf9157bd102f03c https://tale92266-hash.github.io/nobiterminal-repo/./libpng_1.6.59-1_aarch64.deb
 PKG libpng-static 1.6.59-1 304254ca2351161a32eb6a37fd56a736e81f9ed6c6988abb597b149ac732cd54 https://tale92266-hash.github.io/nobiterminal-repo/./libpng-static_1.6.59-1_aarch64.deb
@@ -286,6 +290,10 @@ MARKER libnettle 4.0+really3.10.2-1
 MARKER libnettle-static 4.0+really3.10.2-1
 MARKER libnghttp2 1.71.0-1
 MARKER libnghttp2-static 1.71.0-1
+MARKER libnghttp3 1.20.0-1
+MARKER libnghttp3-static 1.20.0-1
+MARKER libngtcp2 1.27.0-1
+MARKER libngtcp2-static 1.27.0-1
 MARKER libpixman 0.46.4-2
 MARKER libpng 1.6.59-1
 MARKER libpng-static 1.6.59-1
