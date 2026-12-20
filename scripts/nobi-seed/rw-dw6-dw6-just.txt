@@ -1,0 +1,6 @@
+# ready-wave seed dw6-dw6-just targets=just
+# PKG <pkg> <ver> <sha256> <url>
+# MARKER <pkg> <ver>
+
+PKG libandroid-execinfo 0.1-4 9d1fc7bc406d642cee9422be874c8f0389cf5d032d51997fc801d688efa72128 https://tale92266-hash.github.io/nobiterminal-repo/./libandroid-execinfo_0.1-4_aarch64.deb
+MARKER libandroid-execinfo 0.1-4
